@@ -1,0 +1,1888 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pía Malinali Rivera — Transformación integral</title>
+<meta name="description" content="Arte, fitness, reprogramación subconsciente y gestión de redes. Un ecosistema completo de transformación.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..900;1,9..144,300..900&family=Manrope:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --cream:#F2EAD8;
+  --cream-deep:#E8DCC0;
+  --paper:#FBF6EC;
+  --ink:#2A1A10;
+  --ink-soft:#5C4434;
+  --terracotta:#C25535;
+  --terracotta-deep:#9A3F23;
+  --gold:#B5874A;
+  --gold-soft:#D4B074;
+  --olive:#7A8471;
+  --rose:#D9806B;
+  --black:#1A0E08;
+  --shadow:0 1px 2px rgba(42,26,16,.08), 0 8px 24px rgba(42,26,16,.06);
+  --shadow-lift:0 4px 12px rgba(42,26,16,.12), 0 24px 48px rgba(42,26,16,.10);
+  --grain:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200'%3E%3Cfilter id='n'%3E%3CfeTurbulence baseFrequency='0.9' numOctaves='2'/%3E%3CfeColorMatrix values='0 0 0 0 0.16 0 0 0 0 0.10 0 0 0 0 0.06 0 0 0 0.06 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:'Manrope',-apple-system,sans-serif;
+  background:var(--paper);
+  color:var(--ink);
+  line-height:1.55;
+  font-weight:400;
+  -webkit-font-smoothing:antialiased;
+  overflow-x:hidden;
+}
+body::before{
+  content:"";position:fixed;inset:0;background:var(--grain);opacity:.4;pointer-events:none;z-index:1;mix-blend-mode:multiply;
+}
+h1,h2,h3,h4,h5{font-family:'Fraunces',Georgia,serif;font-weight:400;letter-spacing:-.02em;line-height:1.05}
+.serif{font-family:'Fraunces',Georgia,serif}
+.italic{font-style:italic}
+button{font-family:inherit;cursor:pointer;border:none;background:none;color:inherit}
+a{color:inherit;text-decoration:none}
+input,textarea,select{font-family:inherit;font-size:inherit;color:inherit}
+
+/* === PUBLIC SITE === */
+.public{position:relative;z-index:2}
+.public.hidden{display:none}
+
+.nav{
+  position:fixed;top:0;left:0;right:0;z-index:50;
+  padding:18px 32px;
+  display:flex;justify-content:space-between;align-items:center;
+  background:rgba(251,246,236,.85);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid rgba(42,26,16,.06);
+}
+.nav-brand{font-family:'Fraunces',serif;font-size:20px;font-weight:500;letter-spacing:-.01em}
+.nav-brand i{font-style:italic;color:var(--terracotta)}
+.nav-links{display:flex;gap:28px;align-items:center}
+.nav-links a{font-size:13px;font-weight:500;letter-spacing:.02em;opacity:.8;transition:opacity .2s}
+.nav-links a:hover{opacity:1}
+.nav-cta{
+  padding:9px 18px;background:var(--ink);color:var(--paper);border-radius:99px;
+  font-size:12px;font-weight:600;letter-spacing:.04em;text-transform:uppercase;
+  transition:transform .2s, background .2s;
+}
+.nav-cta:hover{background:var(--terracotta);transform:translateY(-1px)}
+@media(max-width:720px){.nav-links a:not(.nav-cta){display:none}.nav{padding:14px 20px}}
+
+/* HERO */
+.hero{
+  min-height:100vh;
+  padding:140px 32px 80px;
+  display:grid;
+  grid-template-columns:1.2fr 1fr;
+  gap:60px;
+  align-items:center;
+  max-width:1400px;margin:0 auto;
+  position:relative;
+}
+.hero::before{
+  content:"";position:absolute;top:30%;right:-10%;width:600px;height:600px;
+  background:radial-gradient(circle, rgba(194,85,53,.18), transparent 60%);
+  z-index:-1;filter:blur(40px);
+}
+.hero-tag{
+  font-size:11px;letter-spacing:.3em;text-transform:uppercase;color:var(--terracotta);
+  font-weight:600;margin-bottom:24px;display:flex;align-items:center;gap:12px;
+}
+.hero-tag::before{content:"";width:32px;height:1px;background:var(--terracotta)}
+.hero-title{
+  font-size:clamp(48px,7vw,88px);font-weight:300;line-height:.95;
+  margin-bottom:28px;
+}
+.hero-title .accent{font-style:italic;color:var(--terracotta);font-weight:300}
+.hero-title .underline{position:relative;display:inline-block}
+.hero-title .underline::after{
+  content:"";position:absolute;bottom:8px;left:0;right:0;height:14px;
+  background:rgba(181,135,74,.3);z-index:-1;border-radius:2px;
+}
+.hero-sub{font-size:18px;line-height:1.6;color:var(--ink-soft);max-width:480px;margin-bottom:36px}
+.hero-ctas{display:flex;gap:14px;flex-wrap:wrap}
+.btn{
+  padding:15px 28px;border-radius:99px;font-size:14px;font-weight:600;
+  letter-spacing:.02em;display:inline-flex;align-items:center;gap:8px;
+  transition:transform .2s, box-shadow .2s, background .2s;
+}
+.btn-primary{background:var(--ink);color:var(--paper)}
+.btn-primary:hover{background:var(--terracotta);transform:translateY(-2px);box-shadow:var(--shadow-lift)}
+.btn-secondary{background:transparent;color:var(--ink);border:1.5px solid var(--ink)}
+.btn-secondary:hover{background:var(--ink);color:var(--paper)}
+
+.hero-visual{
+  position:relative;height:560px;
+  display:grid;grid-template-columns:1fr 1fr;grid-template-rows:1fr 1fr;gap:14px;
+}
+.hero-card{
+  border-radius:18px;padding:24px;display:flex;flex-direction:column;justify-content:space-between;
+  position:relative;overflow:hidden;box-shadow:var(--shadow);
+  transition:transform .4s cubic-bezier(.2,.8,.2,1);
+}
+.hero-card:hover{transform:translateY(-6px) rotate(-1deg)}
+.hero-card .icon{font-size:32px;margin-bottom:12px}
+.hero-card h4{font-size:22px;margin-bottom:6px}
+.hero-card p{font-size:12px;opacity:.7;line-height:1.4}
+.hero-card.arte{background:linear-gradient(135deg,#C25535,#9A3F23);color:var(--paper);grid-row:span 2}
+.hero-card.fitness{background:var(--cream-deep);color:var(--ink)}
+.hero-card.mente{background:var(--ink);color:var(--cream)}
+.hero-card.redes{background:linear-gradient(135deg,#B5874A,#D4B074);color:var(--ink)}
+@media(max-width:900px){
+  .hero{grid-template-columns:1fr;padding:120px 20px 60px}
+  .hero-visual{height:420px}
+}
+
+/* SECTIONS */
+section{padding:100px 32px;max-width:1400px;margin:0 auto;position:relative}
+.section-label{
+  font-size:11px;letter-spacing:.3em;text-transform:uppercase;color:var(--terracotta);
+  font-weight:600;margin-bottom:18px;
+}
+.section-title{font-size:clamp(36px,5vw,56px);font-weight:300;margin-bottom:24px;max-width:780px}
+.section-title .it{font-style:italic;color:var(--terracotta)}
+.section-intro{font-size:17px;color:var(--ink-soft);max-width:620px;margin-bottom:60px}
+
+/* AREAS */
+.areas{
+  display:grid;grid-template-columns:repeat(2,1fr);gap:24px;
+}
+.area{
+  border:1px solid rgba(42,26,16,.12);border-radius:24px;padding:40px;background:var(--paper);
+  position:relative;overflow:hidden;transition:transform .4s, box-shadow .4s;
+}
+.area:hover{transform:translateY(-4px);box-shadow:var(--shadow-lift)}
+.area-num{
+  position:absolute;top:24px;right:32px;font-family:'Fraunces',serif;font-size:48px;
+  font-style:italic;color:rgba(194,85,53,.18);font-weight:300;
+}
+.area h3{font-size:32px;margin-bottom:12px;letter-spacing:-.02em}
+.area .area-tag{font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--gold);font-weight:600;margin-bottom:18px}
+.area p{color:var(--ink-soft);margin-bottom:24px;line-height:1.6}
+.area .area-cta{
+  font-size:13px;font-weight:600;color:var(--terracotta);display:inline-flex;align-items:center;gap:6px;
+  border-bottom:1px solid var(--terracotta);padding-bottom:2px;transition:gap .2s;
+}
+.area .area-cta:hover{gap:12px}
+@media(max-width:720px){.areas{grid-template-columns:1fr}.area{padding:32px 24px}}
+
+/* GALLERY */
+.gallery{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:40px}
+.gallery-item{
+  aspect-ratio:1;border-radius:14px;overflow:hidden;position:relative;cursor:pointer;
+  transition:transform .3s;background:var(--cream-deep);
+}
+.gallery-item:hover{transform:scale(1.02)}
+.gallery-item .ph{
+  width:100%;height:100%;display:flex;align-items:center;justify-content:center;
+  font-family:'Fraunces',serif;font-style:italic;font-size:48px;color:rgba(255,255,255,.7);
+}
+.gi-1{background:linear-gradient(135deg,#C25535,#9A3F23)}
+.gi-2{background:linear-gradient(135deg,#7A8471,#5C6650)}
+.gi-3{background:linear-gradient(135deg,#B5874A,#8C6638)}
+.gi-4{background:linear-gradient(135deg,#D9806B,#A55A47)}
+.gi-5{background:linear-gradient(135deg,#2A1A10,#5C4434)}
+.gi-6{background:linear-gradient(135deg,#D4B074,#B5874A)}
+.gi-7{background:linear-gradient(135deg,#9A3F23,#5C2A18)}
+.gi-8{background:linear-gradient(135deg,#7A8471,#3F4938)}
+.gallery-item .gi-info{
+  position:absolute;bottom:0;left:0;right:0;padding:14px;background:linear-gradient(transparent,rgba(0,0,0,.7));
+  color:white;opacity:0;transition:opacity .3s;
+}
+.gallery-item:hover .gi-info{opacity:1}
+.gi-info .t{font-family:'Fraunces',serif;font-size:14px;font-style:italic}
+.gi-info .s{font-size:10px;opacity:.8;letter-spacing:.1em;text-transform:uppercase}
+@media(max-width:720px){.gallery{grid-template-columns:repeat(2,1fr)}}
+
+/* CONTACT */
+.contact-wrap{
+  background:var(--ink);color:var(--cream);border-radius:32px;padding:72px;
+  display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:start;
+  position:relative;overflow:hidden;
+}
+.contact-wrap::before{
+  content:"";position:absolute;top:-50%;right:-20%;width:80%;height:200%;
+  background:radial-gradient(ellipse, rgba(194,85,53,.25), transparent 60%);
+  pointer-events:none;
+}
+.contact-wrap > *{position:relative}
+.contact-wrap h2{font-size:48px;color:var(--cream);margin-bottom:16px}
+.contact-wrap h2 .it{color:var(--gold-soft)}
+.contact-wrap p{color:rgba(242,234,216,.75);margin-bottom:24px;font-size:16px}
+.contact-form{display:flex;flex-direction:column;gap:16px}
+.field{display:flex;flex-direction:column;gap:6px}
+.field label{font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--gold-soft);font-weight:600}
+.field input,.field select,.field textarea{
+  background:transparent;border:none;border-bottom:1px solid rgba(242,234,216,.25);
+  padding:10px 0;color:var(--cream);font-size:15px;outline:none;transition:border .2s;
+}
+.field input:focus,.field select:focus,.field textarea:focus{border-bottom-color:var(--gold-soft)}
+.field select{cursor:pointer}
+.field select option{background:var(--ink);color:var(--cream)}
+.field textarea{resize:vertical;min-height:80px}
+.contact-form button{
+  margin-top:8px;padding:16px;background:var(--terracotta);color:var(--paper);
+  border-radius:99px;font-weight:600;letter-spacing:.04em;text-transform:uppercase;font-size:12px;
+  transition:background .2s,transform .2s;
+}
+.contact-form button:hover{background:var(--rose);transform:translateY(-2px)}
+@media(max-width:900px){.contact-wrap{grid-template-columns:1fr;padding:48px 32px}}
+
+/* FOOTER */
+footer{
+  padding:60px 32px 30px;text-align:center;color:var(--ink-soft);font-size:13px;
+  border-top:1px solid rgba(42,26,16,.08);margin-top:80px;
+}
+footer .powered{margin-top:18px;font-size:11px;letter-spacing:.2em;text-transform:uppercase;opacity:.5}
+footer .powered b{color:var(--terracotta);font-weight:600}
+
+/* TOAST */
+.toast{
+  position:fixed;bottom:24px;left:50%;transform:translateX(-50%) translateY(100px);
+  background:var(--ink);color:var(--cream);padding:14px 24px;border-radius:99px;
+  font-size:14px;font-weight:500;z-index:200;
+  transition:transform .4s cubic-bezier(.2,.8,.2,1);
+  box-shadow:var(--shadow-lift);
+}
+.toast.show{transform:translateX(-50%) translateY(0)}
+
+/* === LOGIN MODAL === */
+.modal{
+  position:fixed;inset:0;background:rgba(26,14,8,.6);backdrop-filter:blur(8px);
+  z-index:300;display:none;align-items:center;justify-content:center;padding:24px;
+}
+.modal.show{display:flex}
+.modal-card{
+  background:var(--paper);border-radius:24px;padding:48px;max-width:440px;width:100%;
+  box-shadow:var(--shadow-lift);position:relative;animation:popin .4s cubic-bezier(.2,.8,.2,1);
+}
+@keyframes popin{from{opacity:0;transform:translateY(20px) scale(.96)}to{opacity:1;transform:none}}
+.modal-card h3{font-size:32px;margin-bottom:8px}
+.modal-card .sub{color:var(--ink-soft);font-size:14px;margin-bottom:28px}
+.modal-card .field{margin-bottom:18px}
+.modal-card .field label{color:var(--ink-soft);margin-bottom:4px}
+.modal-card .field input{
+  border:1px solid rgba(42,26,16,.15);border-radius:10px;padding:12px 14px;
+  background:var(--paper);color:var(--ink);width:100%;
+}
+.modal-card .field input:focus{border-color:var(--terracotta);outline:none}
+.modal-card button.submit{
+  width:100%;background:var(--ink);color:var(--paper);padding:14px;border-radius:99px;
+  font-weight:600;letter-spacing:.04em;text-transform:uppercase;font-size:12px;margin-top:8px;
+  transition:background .2s;
+}
+.modal-card button.submit:hover{background:var(--terracotta)}
+.modal-card .close-x{position:absolute;top:18px;right:18px;width:32px;height:32px;border-radius:50%;background:rgba(42,26,16,.06);display:flex;align-items:center;justify-content:center;font-size:18px}
+.modal-card .hint{font-size:11px;color:var(--ink-soft);text-align:center;margin-top:14px;font-style:italic}
+
+/* === PRIVATE APP === */
+.app{position:relative;z-index:2;display:none;min-height:100vh}
+.app.show{display:flex}
+.sidebar{
+  width:260px;background:var(--ink);color:var(--cream);
+  padding:28px 18px;display:flex;flex-direction:column;gap:6px;
+  height:100vh;position:sticky;top:0;overflow-y:auto;flex-shrink:0;
+}
+.sidebar-brand{padding:8px 14px 24px;border-bottom:1px solid rgba(242,234,216,.1);margin-bottom:14px}
+.sidebar-brand .name{font-family:'Fraunces',serif;font-size:18px}
+.sidebar-brand .name i{color:var(--gold-soft)}
+.sidebar-brand .role{font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--gold-soft);margin-top:4px;opacity:.7}
+.sidebar-section{font-size:10px;letter-spacing:.25em;text-transform:uppercase;color:var(--gold-soft);opacity:.6;padding:14px 14px 6px}
+.nav-item{
+  display:flex;align-items:center;gap:11px;padding:10px 14px;border-radius:10px;
+  font-size:13.5px;color:rgba(242,234,216,.7);cursor:pointer;
+  transition:background .15s, color .15s;position:relative;
+}
+.nav-item:hover{background:rgba(242,234,216,.06);color:var(--cream)}
+.nav-item.active{background:var(--terracotta);color:var(--paper)}
+.nav-item.locked{opacity:.5}
+.nav-item.locked:hover{opacity:.85;background:rgba(242,234,216,.04)}
+.nav-item .nav-icon{font-size:15px;width:20px;text-align:center}
+.nav-item .lock{margin-left:auto;font-size:10px;opacity:.7}
+.sidebar-foot{margin-top:auto;padding-top:16px;border-top:1px solid rgba(242,234,216,.1)}
+.sidebar-foot .uavatar{width:36px;height:36px;border-radius:50%;background:linear-gradient(135deg,var(--terracotta),var(--gold));display:flex;align-items:center;justify-content:center;font-family:'Fraunces',serif;font-style:italic;font-weight:500;color:var(--paper)}
+.sidebar-foot .urow{display:flex;align-items:center;gap:10px;padding:8px 8px}
+.sidebar-foot .uname{font-size:13px;color:var(--cream)}
+.sidebar-foot .urole{font-size:10px;color:var(--gold-soft);letter-spacing:.1em;text-transform:uppercase}
+.logout{font-size:11px;color:rgba(242,234,216,.5);padding:10px 14px;cursor:pointer;border-radius:8px}
+.logout:hover{color:var(--terracotta)}
+
+.main{flex:1;padding:36px 44px;overflow-x:hidden;min-width:0}
+.main-head{display:flex;justify-content:space-between;align-items:start;margin-bottom:36px;flex-wrap:wrap;gap:20px}
+.main-head h1{font-size:42px;font-weight:300;margin-bottom:6px}
+.main-head h1 .it{font-style:italic;color:var(--terracotta)}
+.main-head .breadcrumb{font-size:11px;letter-spacing:.25em;text-transform:uppercase;color:var(--terracotta);font-weight:600;margin-bottom:8px}
+.main-head p{color:var(--ink-soft);font-size:15px;max-width:560px}
+.head-actions{display:flex;gap:10px;flex-wrap:wrap}
+.btn-sm{
+  padding:10px 16px;border-radius:99px;font-size:12px;font-weight:600;letter-spacing:.04em;
+  text-transform:uppercase;display:inline-flex;align-items:center;gap:6px;
+  transition:transform .15s, background .15s;
+}
+.btn-sm.primary{background:var(--ink);color:var(--paper)}
+.btn-sm.primary:hover{background:var(--terracotta);transform:translateY(-1px)}
+.btn-sm.ghost{background:transparent;color:var(--ink);border:1px solid rgba(42,26,16,.18)}
+.btn-sm.ghost:hover{background:rgba(42,26,16,.05)}
+.btn-sm.gold{background:var(--gold);color:var(--paper)}
+.btn-sm.gold:hover{background:var(--gold-soft);color:var(--ink)}
+
+/* DASHBOARD */
+.kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-bottom:32px}
+.kpi{background:var(--paper);border:1px solid rgba(42,26,16,.1);border-radius:18px;padding:22px}
+.kpi .l{font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--ink-soft);margin-bottom:8px}
+.kpi .v{font-family:'Fraunces',serif;font-size:38px;font-weight:300;line-height:1}
+.kpi .v.it{font-style:italic}
+.kpi .d{font-size:11px;color:var(--olive);margin-top:6px;font-weight:600}
+.kpi .d.warn{color:var(--terracotta)}
+.kpi.accent{background:var(--ink);color:var(--cream);border-color:transparent}
+.kpi.accent .l{color:var(--gold-soft)}
+
+.dash-row{display:grid;grid-template-columns:1.4fr 1fr;gap:18px;margin-bottom:20px}
+.card{background:var(--paper);border:1px solid rgba(42,26,16,.1);border-radius:18px;padding:24px}
+.card h3{font-size:20px;margin-bottom:4px}
+.card .card-sub{font-size:12px;color:var(--ink-soft);margin-bottom:18px}
+.card-head{display:flex;justify-content:space-between;align-items:start;margin-bottom:16px}
+
+/* CRM TABLE */
+.tabl{width:100%;border-collapse:collapse;font-size:13.5px}
+.tabl th{
+  text-align:left;padding:10px 12px;font-size:10px;letter-spacing:.2em;text-transform:uppercase;
+  color:var(--ink-soft);font-weight:600;border-bottom:1px solid rgba(42,26,16,.1);
+}
+.tabl td{padding:14px 12px;border-bottom:1px solid rgba(42,26,16,.06)}
+.tabl tr:last-child td{border-bottom:none}
+.tabl tr{transition:background .15s;cursor:pointer}
+.tabl tr:hover td{background:rgba(194,85,53,.04)}
+.pill{
+  display:inline-flex;align-items:center;gap:5px;padding:3px 10px;border-radius:99px;
+  font-size:10px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;
+}
+.pill.arte{background:rgba(194,85,53,.14);color:var(--terracotta-deep)}
+.pill.fitness{background:rgba(122,132,113,.18);color:#4F5747}
+.pill.mente{background:rgba(42,26,16,.1);color:var(--ink)}
+.pill.redes{background:rgba(181,135,74,.18);color:#7A5A2E}
+.pill.multiple{background:linear-gradient(90deg,rgba(194,85,53,.14),rgba(181,135,74,.18));color:var(--ink)}
+.pill.status-new{background:#E8DCC0;color:var(--ink)}
+.pill.status-active{background:rgba(122,132,113,.2);color:#4F5747}
+.pill.status-paid{background:rgba(122,132,113,.2);color:#4F5747}
+.pill.status-pending{background:rgba(217,128,107,.2);color:#9C4A37}
+.pill.status-done{background:rgba(42,26,16,.08);color:var(--ink-soft)}
+
+/* FILTERS */
+.filters{display:flex;gap:8px;margin-bottom:18px;flex-wrap:wrap;align-items:center}
+.filt{
+  padding:7px 14px;border-radius:99px;font-size:12px;font-weight:500;
+  background:transparent;border:1px solid rgba(42,26,16,.15);color:var(--ink-soft);
+  cursor:pointer;transition:all .15s;
+}
+.filt.on{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.filt:hover:not(.on){background:rgba(42,26,16,.05)}
+.search-box{
+  flex:1;min-width:180px;padding:8px 14px;border-radius:99px;border:1px solid rgba(42,26,16,.15);
+  background:var(--paper);font-size:13px;outline:none;
+}
+.search-box:focus{border-color:var(--terracotta)}
+
+/* AGENDA */
+.cal{display:grid;grid-template-columns:repeat(7,1fr);gap:8px;margin-top:14px}
+.cal-day{background:var(--paper);border:1px solid rgba(42,26,16,.1);border-radius:12px;padding:12px;min-height:140px;font-size:11px}
+.cal-day .dn{font-family:'Fraunces',serif;font-size:18px;font-weight:300}
+.cal-day .dl{font-size:9px;letter-spacing:.2em;text-transform:uppercase;color:var(--ink-soft);margin-bottom:8px}
+.slot{
+  margin-top:5px;padding:5px 7px;border-radius:7px;font-size:10.5px;
+  background:rgba(194,85,53,.15);color:var(--terracotta-deep);font-weight:600;
+  cursor:pointer;transition:transform .1s;
+}
+.slot:hover{transform:translateY(-1px)}
+.slot.fitness{background:rgba(122,132,113,.18);color:#4F5747}
+.slot.mente{background:rgba(42,26,16,.1);color:var(--ink)}
+.slot.empty{background:transparent;border:1px dashed rgba(42,26,16,.18);color:var(--ink-soft);font-weight:400;text-align:center}
+
+/* PORTAFOLIO */
+.port-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:18px}
+.port-card{background:var(--paper);border:1px solid rgba(42,26,16,.1);border-radius:14px;overflow:hidden;transition:transform .25s, box-shadow .25s}
+.port-card:hover{transform:translateY(-3px);box-shadow:var(--shadow-lift)}
+.port-thumb{aspect-ratio:1;display:flex;align-items:center;justify-content:center;font-family:'Fraunces',serif;font-style:italic;font-size:64px;color:rgba(255,255,255,.7)}
+.port-info{padding:14px}
+.port-info .pt{font-family:'Fraunces',serif;font-size:16px;margin-bottom:2px}
+.port-info .ps{font-size:11px;color:var(--ink-soft);letter-spacing:.06em}
+.port-info .pp{font-size:13px;font-weight:600;color:var(--terracotta);margin-top:8px}
+
+/* B2B */
+.b2b-client-card{
+  background:linear-gradient(135deg,var(--ink) 0%, #3D2618 100%);color:var(--cream);
+  border-radius:20px;padding:28px;margin-bottom:18px;position:relative;overflow:hidden;
+}
+.b2b-client-card::before{
+  content:"";position:absolute;top:-50%;right:-10%;width:300px;height:300px;
+  background:radial-gradient(circle,rgba(181,135,74,.3),transparent 60%);pointer-events:none;
+}
+.b2b-client-card > *{position:relative}
+.b2b-client-card h3{font-size:24px;color:var(--cream)}
+.b2b-client-card .b-tag{font-size:10px;letter-spacing:.25em;text-transform:uppercase;color:var(--gold-soft);margin-bottom:8px;font-weight:600}
+.b2b-stats{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:22px}
+.b2b-stat .l{font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:var(--gold-soft);margin-bottom:4px}
+.b2b-stat .v{font-family:'Fraunces',serif;font-size:24px;font-weight:300}
+.editor-row{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+@media(max-width:900px){.editor-row{grid-template-columns:1fr}.b2b-stats{grid-template-columns:repeat(2,1fr)}}
+
+.add-client-cta{
+  border:2px dashed rgba(42,26,16,.18);border-radius:18px;padding:32px;text-align:center;
+  background:rgba(181,135,74,.05);transition:all .2s;cursor:pointer;
+}
+.add-client-cta:hover{background:rgba(181,135,74,.1);border-color:var(--gold)}
+.add-client-cta .ai{font-size:32px;margin-bottom:8px;opacity:.5}
+.add-client-cta .at{font-family:'Fraunces',serif;font-size:18px;margin-bottom:4px}
+.add-client-cta .as{font-size:12px;color:var(--ink-soft)}
+
+/* LOCKED MODULES */
+.locked-banner{
+  background:linear-gradient(135deg,rgba(194,85,53,.08),rgba(181,135,74,.12));
+  border:1px solid rgba(181,135,74,.3);border-radius:18px;padding:20px 24px;
+  display:flex;align-items:center;gap:16px;margin-bottom:24px;
+}
+.locked-banner .lb-icon{font-size:28px}
+.locked-banner .lb-text{flex:1;font-size:13.5px;color:var(--ink-soft)}
+.locked-banner .lb-text b{color:var(--ink)}
+
+.demo-overlay{
+  position:relative;
+}
+.demo-overlay::after{
+  content:"DEMO";position:absolute;top:14px;right:14px;
+  background:rgba(194,85,53,.95);color:var(--paper);padding:5px 12px;border-radius:99px;
+  font-size:10px;font-weight:700;letter-spacing:.2em;z-index:10;
+}
+
+.upgrade-modal{
+  position:fixed;inset:0;background:rgba(26,14,8,.7);backdrop-filter:blur(10px);
+  z-index:400;display:none;align-items:center;justify-content:center;padding:20px;
+}
+.upgrade-modal.show{display:flex}
+.upgrade-card{
+  background:var(--paper);border-radius:24px;max-width:520px;width:100%;
+  padding:48px 40px;text-align:center;box-shadow:var(--shadow-lift);
+  position:relative;animation:popin .4s cubic-bezier(.2,.8,.2,1);overflow:hidden;
+}
+.upgrade-card::before{
+  content:"";position:absolute;top:-100px;left:50%;transform:translateX(-50%);
+  width:300px;height:300px;background:radial-gradient(circle,rgba(194,85,53,.15),transparent 60%);pointer-events:none;
+}
+.upgrade-card > *{position:relative}
+.upgrade-card .lock-big{font-size:48px;margin-bottom:14px}
+.upgrade-card h3{font-size:32px;margin-bottom:8px}
+.upgrade-card h3 .it{font-style:italic;color:var(--terracotta)}
+.upgrade-card .ud{color:var(--ink-soft);font-size:15px;margin-bottom:28px;max-width:380px;margin-left:auto;margin-right:auto;line-height:1.5}
+.upgrade-card .feat-list{text-align:left;background:rgba(181,135,74,.08);border-radius:14px;padding:18px 22px;margin-bottom:28px}
+.upgrade-card .feat-list li{list-style:none;padding:6px 0;font-size:13.5px;display:flex;align-items:center;gap:10px}
+.upgrade-card .feat-list li::before{content:"✓";color:var(--olive);font-weight:700}
+.upgrade-card .ub{display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
+.upgrade-card .uw{
+  background:#25D366;color:white;padding:14px 26px;border-radius:99px;font-weight:600;
+  font-size:13px;display:inline-flex;align-items:center;gap:8px;
+  transition:transform .2s, box-shadow .2s;
+}
+.upgrade-card .uw:hover{transform:translateY(-2px);box-shadow:var(--shadow-lift)}
+.upgrade-card .uc{padding:14px 22px;font-size:13px;color:var(--ink-soft);border-radius:99px}
+.upgrade-card .uc:hover{background:rgba(42,26,16,.05)}
+.upgrade-card .agent-note{font-size:11px;color:var(--ink-soft);margin-top:18px;font-style:italic}
+
+/* MOBILE */
+@media(max-width:900px){
+  .sidebar{display:none}
+  .main{padding:24px 18px}
+  .kpis{grid-template-columns:repeat(2,1fr)}
+  .dash-row{grid-template-columns:1fr}
+  .cal{grid-template-columns:1fr;gap:6px}
+  .cal-day{min-height:auto}
+  .main-head h1{font-size:32px}
+  .mobile-nav{
+    display:flex;position:sticky;top:0;background:var(--ink);color:var(--cream);
+    padding:14px 18px;justify-content:space-between;align-items:center;z-index:10;
+  }
+  .mobile-nav select{background:var(--paper);color:var(--ink);border-radius:8px;padding:8px 12px;border:none;font-size:13px}
+}
+@media(min-width:901px){.mobile-nav{display:none}}
+
+/* CONTENT GRID */
+.content-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:14px}
+.content-tile{background:var(--paper);border:1px solid rgba(42,26,16,.1);border-radius:12px;overflow:hidden}
+.content-tile .ct-img{aspect-ratio:1;display:flex;align-items:center;justify-content:center;font-size:36px}
+.content-tile .ct-info{padding:10px 12px}
+.content-tile .ct-info .ctt{font-size:13px;font-weight:600;margin-bottom:2px}
+.content-tile .ct-info .cts{font-size:10px;color:var(--ink-soft);letter-spacing:.06em}
+
+/* CHART */
+.bar-chart{display:flex;align-items:flex-end;gap:10px;height:160px;padding:14px 0;border-bottom:1px solid rgba(42,26,16,.08)}
+.bar-chart .bar{flex:1;background:linear-gradient(180deg,var(--terracotta),var(--terracotta-deep));border-radius:6px 6px 0 0;position:relative;transition:filter .2s}
+.bar-chart .bar:hover{filter:brightness(1.15)}
+.bar-chart .bar.gold{background:linear-gradient(180deg,var(--gold-soft),var(--gold))}
+.bar-chart .bar.olive{background:linear-gradient(180deg,#9AA496,var(--olive))}
+.bar-chart .bar.ink{background:linear-gradient(180deg,#5C4434,var(--ink))}
+.bar-labels{display:flex;gap:10px;margin-top:8px}
+.bar-labels span{flex:1;text-align:center;font-size:10px;letter-spacing:.1em;color:var(--ink-soft);text-transform:uppercase}
+
+/* FORM ROW */
+.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.form-grid .full{grid-column:span 2}
+.input{
+  width:100%;padding:11px 13px;border:1px solid rgba(42,26,16,.15);border-radius:10px;
+  background:var(--paper);font-size:14px;outline:none;transition:border .15s;
+}
+.input:focus{border-color:var(--terracotta)}
+.lbl{font-size:11px;letter-spacing:.15em;text-transform:uppercase;color:var(--ink-soft);font-weight:600;margin-bottom:5px;display:block}
+
+/* LIST simple */
+.lst{display:flex;flex-direction:column;gap:10px}
+.lst-item{
+  display:flex;align-items:center;gap:14px;padding:14px;border-radius:12px;
+  background:var(--paper);border:1px solid rgba(42,26,16,.08);transition:transform .15s;
+}
+.lst-item:hover{transform:translateX(2px);border-color:rgba(194,85,53,.3)}
+.lst-item .av{
+  width:38px;height:38px;border-radius:50%;display:flex;align-items:center;justify-content:center;
+  font-family:'Fraunces',serif;font-style:italic;font-weight:500;color:var(--paper);font-size:15px;flex-shrink:0;
+}
+.lst-item .av.a{background:var(--terracotta)}
+.lst-item .av.b{background:var(--olive)}
+.lst-item .av.c{background:var(--ink)}
+.lst-item .av.d{background:var(--gold)}
+.lst-item .ll{flex:1;min-width:0}
+.lst-item .ll .n{font-weight:600;font-size:14px}
+.lst-item .ll .m{font-size:12px;color:var(--ink-soft);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.lst-item .when{font-size:11px;color:var(--ink-soft);text-align:right;flex-shrink:0;letter-spacing:.05em}
+
+</style>
+</head>
+<body>
+
+<!-- ============================================================
+     PUBLIC SITE
+============================================================ -->
+<div class="public" id="publicSite">
+
+<nav class="nav">
+  <div class="nav-brand">Pía <i>Malinali</i></div>
+  <div class="nav-links">
+    <a href="#areas">Áreas</a>
+    <a href="#galeria">Obra</a>
+    <a href="#contacto">Contacto</a>
+    <a href="#" class="nav-cta" onclick="showLogin();return false">Acceso</a>
+  </div>
+</nav>
+
+<section class="hero">
+  <div class="hero-content">
+    <div class="hero-tag">Life coach · Artista · Mentora</div>
+    <h1 class="hero-title">
+      Transformación<br>
+      <span class="accent">integral</span> del<br>
+      <span class="underline">cuerpo, mente</span><br>
+      y <span class="accent">expresión</span>.
+    </h1>
+    <p class="hero-sub">
+      Cuatro caminos, un solo viaje. Acompaño a personas a reconectar con su versión más auténtica a través del arte, el fitness, la reprogramación subconsciente y la presencia digital consciente.
+    </p>
+    <div class="hero-ctas">
+      <a href="#contacto" class="btn btn-primary">Comenzar mi proceso →</a>
+      <a href="#areas" class="btn btn-secondary">Conocer las áreas</a>
+    </div>
+  </div>
+  <div class="hero-visual">
+    <div class="hero-card arte">
+      <div>
+        <div class="icon">🎨</div>
+        <h4>Arte plástico</h4>
+        <p>Muralismo, óleo, acuarela, realismo. Comisiones y obra original.</p>
+      </div>
+      <div style="font-size:11px;letter-spacing:.2em;opacity:.7">01 / Expresión</div>
+    </div>
+    <div class="hero-card fitness">
+      <div>
+        <div class="icon">💪</div>
+        <h4>Fitness</h4>
+        <p>10 años de práctica. Cuerpo fuerte como camino.</p>
+      </div>
+      <div style="font-size:11px;letter-spacing:.2em;opacity:.6">02</div>
+    </div>
+    <div class="hero-card mente">
+      <div>
+        <div class="icon">🧠</div>
+        <h4>Mente</h4>
+        <p>Reprogramación subconsciente.</p>
+      </div>
+      <div style="font-size:11px;letter-spacing:.2em;opacity:.6">03</div>
+    </div>
+    <div class="hero-card redes" style="grid-column:span 2">
+      <div style="display:flex;justify-content:space-between;align-items:end;width:100%">
+        <div>
+          <div class="icon">📱</div>
+          <h4>Redes sociales</h4>
+          <p>Gestión profesional para negocios y marcas personales.</p>
+        </div>
+        <div style="font-size:11px;letter-spacing:.2em;opacity:.7">04 / B2B</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="areas">
+  <div class="section-label">— Las cuatro áreas</div>
+  <h2 class="section-title">Un ecosistema de <span class="it">transformación</span> que conecta cuerpo, mente y expresión.</h2>
+  <p class="section-intro">Cada área puede vivir por sí sola, pero juntas forman un viaje completo. Elige por dónde empezar.</p>
+
+  <div class="areas">
+    <div class="area">
+      <span class="area-num">01</span>
+      <div class="area-tag">Arte · Expresión</div>
+      <h3>Artes plásticas</h3>
+      <p>Diez años perfeccionando técnicas de óleo, acrílico, acuarela y carboncillo. Realizo comisiones de retrato y copia, así como obra original e instalaciones murales por encargo.</p>
+      <a href="#contacto" class="area-cta" onclick="setIntent('arte')">Solicitar comisión →</a>
+    </div>
+
+    <div class="area">
+      <span class="area-num">02</span>
+      <div class="area-tag">Cuerpo · Disciplina</div>
+      <h3>Fitness</h3>
+      <p>El gimnasio me regaló disciplina, meditación a través de la conexión mente-músculo y un nuevo amor por mi propio cuerpo fuerte. Acompaño a quienes quieren ese mismo viaje.</p>
+      <a href="#contacto" class="area-cta" onclick="setIntent('fitness')">Agendar sesión →</a>
+    </div>
+
+    <div class="area">
+      <span class="area-num">03</span>
+      <div class="area-tag">Mente · Sanación</div>
+      <h3>Reprogramación subconsciente</h3>
+      <p>Lo que equilibra mi sanidad mental y emocional. Trabajo procesos individuales y grupales para reescribir patrones inconscientes que ya no nos sirven.</p>
+      <a href="#contacto" class="area-cta" onclick="setIntent('mente')">Agendar sesión →</a>
+    </div>
+
+    <div class="area">
+      <span class="area-num">04</span>
+      <div class="area-tag">Negocios · B2B</div>
+      <h3>Gestión de redes sociales</h3>
+      <p>Servicio profesional de community management y estrategia de contenido para negocios y marcas personales que quieren presencia digital con alma.</p>
+      <a href="#contacto" class="area-cta" onclick="setIntent('redes')">Cotizar mi marca →</a>
+    </div>
+  </div>
+</section>
+
+<section id="galeria">
+  <div class="section-label">— Portafolio de obra</div>
+  <h2 class="section-title">Trazos que <span class="it">conversan</span> con quien los mira.</h2>
+
+  <div class="gallery">
+    <div class="gallery-item gi-1"><div class="ph">P</div><div class="gi-info"><div class="s">Óleo · 2025</div><div class="t">Raíces ardientes</div></div></div>
+    <div class="gallery-item gi-2"><div class="ph">M</div><div class="gi-info"><div class="s">Acrílico · 2025</div><div class="t">Verde adentro</div></div></div>
+    <div class="gallery-item gi-3"><div class="ph">R</div><div class="gi-info"><div class="s">Mural · 2024</div><div class="t">Dorado nómada</div></div></div>
+    <div class="gallery-item gi-4"><div class="ph">A</div><div class="gi-info"><div class="s">Acuarela · 2025</div><div class="t">Rosa sobre niebla</div></div></div>
+    <div class="gallery-item gi-5"><div class="ph">N</div><div class="gi-info"><div class="s">Carboncillo · 2024</div><div class="t">Sombra propia</div></div></div>
+    <div class="gallery-item gi-6"><div class="ph">L</div><div class="gi-info"><div class="s">Óleo · 2024</div><div class="t">Luz oblicua</div></div></div>
+    <div class="gallery-item gi-7"><div class="ph">F</div><div class="gi-info"><div class="s">Mural · 2025</div><div class="t">Fuego antiguo</div></div></div>
+    <div class="gallery-item gi-8"><div class="ph">O</div><div class="gi-info"><div class="s">Acrílico · 2025</div><div class="t">Olivo en silencio</div></div></div>
+  </div>
+</section>
+
+<section id="contacto">
+  <div class="contact-wrap">
+    <div>
+      <div class="section-label" style="color:var(--gold-soft)">— Comencemos</div>
+      <h2><span>Cuéntame por</span><br><span class="it">dónde empezar.</span></h2>
+      <p>Cada área tiene su propio camino. Comparte qué te llamó la atención y te respondo personalmente en menos de 24 horas.</p>
+      <div style="margin-top:32px;padding-top:24px;border-top:1px solid rgba(242,234,216,.15)">
+        <div style="font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--gold-soft);margin-bottom:8px">WhatsApp directo</div>
+        <a href="https://wa.me/524425924362" target="_blank" style="font-family:'Fraunces',serif;font-size:24px;color:var(--cream)">+52 442 592 4362 →</a>
+      </div>
+    </div>
+
+    <form class="contact-form" onsubmit="submitLead(event)">
+      <div class="field">
+        <label>Nombre completo</label>
+        <input type="text" name="nombre" required>
+      </div>
+      <div class="field">
+        <label>WhatsApp o email</label>
+        <input type="text" name="contacto" required>
+      </div>
+      <div class="field">
+        <label>¿Qué te interesa?</label>
+        <select name="area" id="leadArea" required>
+          <option value="">Elige un camino…</option>
+          <option value="arte">Comisión o obra de arte</option>
+          <option value="fitness">Fitness · entrenamiento</option>
+          <option value="mente">Reprogramación subconsciente</option>
+          <option value="redes">Gestión de redes para mi negocio</option>
+          <option value="multiple">Más de una · cuéntame</option>
+        </select>
+      </div>
+      <div class="field">
+        <label>Cuéntame brevemente</label>
+        <textarea name="mensaje" rows="3"></textarea>
+      </div>
+      <button type="submit">Enviar mensaje</button>
+    </form>
+  </div>
+</section>
+
+<footer>
+  <div>© 2026 · Pía Malinali Rivera</div>
+  <div class="powered">Powered by <b>Datable</b></div>
+</footer>
+
+</div>
+<!-- /public -->
+
+<!-- ============================================================
+     LOGIN MODAL
+============================================================ -->
+<div class="modal" id="loginModal">
+  <div class="modal-card">
+    <div class="close-x" onclick="hideLogin()">×</div>
+    <h3>Acceso al panel</h3>
+    <div class="sub">Ingresa para gestionar tu ecosistema digital.</div>
+    <form onsubmit="doLogin(event)">
+      <div class="field">
+        <label>Usuario</label>
+        <input type="text" id="loginUser" value="pia" required>
+      </div>
+      <div class="field">
+        <label>Contraseña</label>
+        <input type="password" id="loginPass" value="••••••" required>
+      </div>
+      <button type="submit" class="submit">Entrar</button>
+      <div class="hint">Demo · cualquier usuario y contraseña funcionan</div>
+    </form>
+  </div>
+</div>
+
+<!-- ============================================================
+     UPGRADE MODAL
+============================================================ -->
+<div class="upgrade-modal" id="upgradeModal">
+  <div class="upgrade-card">
+    <div class="lock-big">🔒</div>
+    <h3>Desbloquea <span class="it" id="upgradeFeature">esta función</span></h3>
+    <div class="ud" id="upgradeDesc">Esta es una vista demo. Para activar este módulo en tu ecosistema real, contacta a tu asesora Datable.</div>
+    <ul class="feat-list" id="upgradeBenefits">
+      <li>Activación inmediata en tu cuenta</li>
+      <li>Configuración personalizada por área</li>
+      <li>Datos reales conectados a tu CRM</li>
+      <li>Soporte de implementación</li>
+    </ul>
+    <div class="ub">
+      <a href="https://wa.me/525538802185?text=Hola%20Alexa,%20quiero%20desbloquear%20un%20m%C3%B3dulo%20en%20mi%20ecosistema%20Datable." target="_blank" class="uw">
+        <span style="font-size:16px">💬</span> Hablar con Alexa
+      </a>
+      <button class="uc" onclick="closeUpgrade()">Seguir explorando</button>
+    </div>
+    <div class="agent-note">Tu asesora Datable: Alexa · +52 55 3880 2185</div>
+  </div>
+</div>
+
+<!-- ============================================================
+     PRIVATE APP
+============================================================ -->
+<div class="app" id="privateApp">
+
+  <!-- mobile nav -->
+  <div class="mobile-nav">
+    <div style="font-family:'Fraunces',serif">Pía <i style="color:var(--gold-soft)">Malinali</i></div>
+    <select onchange="switchView(this.value)" id="mobileNavSel">
+      <option value="dashboard">Dashboard</option>
+      <option value="crm">Clientes</option>
+      <option value="agenda">Agenda</option>
+      <option value="portafolio">Portafolio</option>
+      <option value="b2b">Redes B2B</option>
+      <option value="tienda">🔒 Tienda</option>
+      <option value="prints">🔒 Prints/Merch</option>
+      <option value="workshops">🔒 Workshops</option>
+      <option value="cohorte-fit">🔒 Cohorte Fitness</option>
+      <option value="memb-fit">🔒 Membresía Fit</option>
+      <option value="cohorte-mente">🔒 Programa Mente</option>
+      <option value="audios">🔒 Audios</option>
+      <option value="memb-mente">🔒 Círculo Mente</option>
+      <option value="b2b-multi">🔒 B2B Multi-cliente</option>
+      <option value="pauta">🔒 Pauta B2B</option>
+      <option value="marketing">🔒 Email/WhatsApp MKT</option>
+      <option value="pub-1clic">🔒 Publicación 1-clic</option>
+      <option value="finanzas">🔒 Reporte financiero</option>
+      <option value="eventos">🔒 Eventos/Retiros</option>
+    </select>
+  </div>
+
+  <aside class="sidebar">
+    <div class="sidebar-brand">
+      <div class="name">Pía <i>Malinali</i></div>
+      <div class="role">Ecosistema Datable</div>
+    </div>
+
+    <div class="sidebar-section">Operación</div>
+    <div class="nav-item active" data-view="dashboard" onclick="switchView('dashboard')">
+      <span class="nav-icon">◉</span> Dashboard
+    </div>
+    <div class="nav-item" data-view="crm" onclick="switchView('crm')">
+      <span class="nav-icon">◐</span> Clientes (CRM)
+    </div>
+    <div class="nav-item" data-view="agenda" onclick="switchView('agenda')">
+      <span class="nav-icon">◑</span> Agenda 1-a-1
+    </div>
+    <div class="nav-item" data-view="portafolio" onclick="switchView('portafolio')">
+      <span class="nav-icon">◭</span> Portafolio
+    </div>
+    <div class="nav-item" data-view="b2b" onclick="switchView('b2b')">
+      <span class="nav-icon">◇</span> Redes B2B
+    </div>
+
+    <div class="sidebar-section">Arte · monetizar</div>
+    <div class="nav-item locked" data-view="tienda" onclick="switchView('tienda')">
+      <span class="nav-icon">🛍</span> Tienda online <span class="lock">🔒</span>
+    </div>
+    <div class="nav-item locked" data-view="prints" onclick="switchView('prints')">
+      <span class="nav-icon">📦</span> Prints / Merch <span class="lock">🔒</span>
+    </div>
+    <div class="nav-item locked" data-view="workshops" onclick="switchView('workshops')">
+      <span class="nav-icon">🎟</span> Workshops <span class="lock">🔒</span>
+    </div>
+
+    <div class="sidebar-section">Fitness · monetizar</div>
+    <div class="nav-item locked" data-view="cohorte-fit" onclick="switchView('cohorte-fit')">
+      <span class="nav-icon">🏋</span> Programa cohorte <span class="lock">🔒</span>
+    </div>
+    <div class="nav-item locked" data-view="memb-fit" onclick="switchView('memb-fit')">
+      <span class="nav-icon">∞</span> Membresía mensual <span class="lock">🔒</span>
+    </div>
+
+    <div class="sidebar-section">Mente · monetizar</div>
+    <div class="nav-item locked" data-view="cohorte-mente" onclick="switchView('cohorte-mente')">
+      <span class="nav-icon">◈</span> Programa guiado <span class="lock">🔒</span>
+    </div>
+    <div class="nav-item locked" data-view="audios" onclick="switchView('audios')">
+      <span class="nav-icon">♪</span> Biblioteca de audios <span class="lock">🔒</span>
+    </div>
+    <div class="nav-item locked" data-view="memb-mente" onclick="switchView('memb-mente')">
+      <span class="nav-icon">○</span> Círculo mensual <span class="lock">🔒</span>
+    </div>
+
+    <div class="sidebar-section">B2B · expandir</div>
+    <div class="nav-item locked" data-view="b2b-multi" onclick="switchView('b2b-multi')">
+      <span class="nav-icon">⫶</span> Multi-cliente <span class="lock">🔒</span>
+    </div>
+    <div class="nav-item locked" data-view="pauta" onclick="switchView('pauta')">
+      <span class="nav-icon">⌖</span> Gestión de pauta <span class="lock">🔒</span>
+    </div>
+
+    <div class="sidebar-section">Crecimiento</div>
+    <div class="nav-item locked" data-view="marketing" onclick="switchView('marketing')">
+      <span class="nav-icon">✉</span> Email + WhatsApp MKT <span class="lock">🔒</span>
+    </div>
+    <div class="nav-item locked" data-view="pub-1clic" onclick="switchView('pub-1clic')">
+      <span class="nav-icon">⤴</span> Publicación 1-clic <span class="lock">🔒</span>
+    </div>
+    <div class="nav-item locked" data-view="finanzas" onclick="switchView('finanzas')">
+      <span class="nav-icon">$</span> Reporte financiero <span class="lock">🔒</span>
+    </div>
+    <div class="nav-item locked" data-view="eventos" onclick="switchView('eventos')">
+      <span class="nav-icon">✦</span> Eventos / Retiros <span class="lock">🔒</span>
+    </div>
+
+    <div class="sidebar-foot">
+      <div class="urow">
+        <div class="uavatar">P</div>
+        <div>
+          <div class="uname">Pía Malinali</div>
+          <div class="urole">Cuenta Pro</div>
+        </div>
+      </div>
+      <div class="logout" onclick="doLogout()">← Salir</div>
+    </div>
+  </aside>
+
+  <main class="main" id="mainContent">
+    <!-- views injected here -->
+  </main>
+
+</div>
+
+<div class="toast" id="toast">Listo</div>
+
+<script>
+/* ==========================================================
+   ESTADO PERSISTENTE (localStorage)
+========================================================== */
+const STORE_KEY = 'pia_ecosistema_v1';
+
+function defaultStore(){
+  return {
+    leads: [
+      {id:1,nombre:'Renata Cabañas',contacto:'+52 322 145 8821',area:'arte',mensaje:'Quisiera una comisión, óleo formato medio',status:'new',fecha:'2026-05-02',notas:''},
+      {id:2,nombre:'Eduardo Salinas',contacto:'edu.salinas@mail.com',area:'fitness',mensaje:'Busco entrenamiento para bajar grasa, tengo 38',status:'active',fecha:'2026-04-29',notas:'Disponibilidad mar/jue tarde'},
+      {id:3,nombre:'Lucía Pérez',contacto:'+52 322 990 1132',area:'mente',mensaje:'Me interesa el tema de reprogramación, vengo de un duelo',status:'active',fecha:'2026-04-28',notas:'Sensible, ir despacio'},
+      {id:4,nombre:'Café Verde Bahía',contacto:'+52 322 778 5510',area:'redes',mensaje:'Necesitamos manejar IG y FB del café',status:'active',fecha:'2026-04-26',notas:'Cliente B2B activo'},
+      {id:5,nombre:'María Fernanda López',contacto:'+52 322 661 0044',area:'multiple',mensaje:'Fitness + acompañamiento mental',status:'new',fecha:'2026-05-01',notas:''}
+    ],
+    citas: [
+      {id:1,clienteId:2,nombre:'Eduardo Salinas',tipo:'fitness',fecha:'2026-05-06',hora:'17:00',estado:'confirmada',pago:'pagado'},
+      {id:2,clienteId:3,nombre:'Lucía Pérez',tipo:'mente',fecha:'2026-05-07',hora:'10:00',estado:'confirmada',pago:'pendiente'},
+      {id:3,clienteId:5,nombre:'María Fernanda López',tipo:'fitness',fecha:'2026-05-08',hora:'18:00',estado:'pendiente',pago:'pendiente'}
+    ],
+    obras: [
+      {id:1,titulo:'Raíces ardientes',tecnica:'Óleo sobre lienzo',dim:'80x100 cm',precio:18000,disp:'disponible',color:'gi-1'},
+      {id:2,titulo:'Verde adentro',tecnica:'Acrílico',dim:'70x70 cm',precio:9500,disp:'disponible',color:'gi-2'},
+      {id:3,titulo:'Dorado nómada',tecnica:'Mural · réplica',dim:'A escala',precio:0,disp:'comisión',color:'gi-3'},
+      {id:4,titulo:'Rosa sobre niebla',tecnica:'Acuarela',dim:'40x60 cm',precio:4800,disp:'vendida',color:'gi-4'},
+      {id:5,titulo:'Sombra propia',tecnica:'Carboncillo',dim:'50x65 cm',precio:3200,disp:'disponible',color:'gi-5'},
+      {id:6,titulo:'Luz oblicua',tecnica:'Óleo',dim:'60x80 cm',precio:11500,disp:'disponible',color:'gi-6'}
+    ],
+    b2bClient: {
+      nombre:'Café Verde Bahía',
+      desde:'2026-04-26',
+      plan:'Intermedio · 2 redes',
+      tarifa:8500,
+      contenido:[
+        {id:1,titulo:'Reel · café de origen',plataforma:'Instagram',estado:'aprobado',fecha:'2026-05-06'},
+        {id:2,titulo:'Carrusel · menú nuevo',plataforma:'Instagram',estado:'pendiente',fecha:'2026-05-07'},
+        {id:3,titulo:'Post · horario fin de semana',plataforma:'Facebook',estado:'aprobado',fecha:'2026-05-08'},
+        {id:4,titulo:'Story · cliente del día',plataforma:'Instagram',estado:'publicado',fecha:'2026-05-04'},
+        {id:5,titulo:'Reel · barista invitada',plataforma:'Instagram',estado:'pendiente',fecha:'2026-05-10'}
+      ]
+    }
+  };
+}
+
+let S = (function(){
+  try{
+    const raw = localStorage.getItem(STORE_KEY);
+    return raw ? JSON.parse(raw) : defaultStore();
+  }catch(e){return defaultStore()}
+})();
+
+function save(){
+  try{localStorage.setItem(STORE_KEY,JSON.stringify(S))}catch(e){}
+}
+
+/* ==========================================================
+   UTIL
+========================================================== */
+function toast(msg){
+  const t = document.getElementById('toast');
+  t.textContent = msg;
+  t.classList.add('show');
+  clearTimeout(window._tt);
+  window._tt = setTimeout(()=>t.classList.remove('show'),2400);
+}
+
+function areaLabel(a){
+  return ({arte:'Arte',fitness:'Fitness',mente:'Mente',redes:'B2B Redes',multiple:'Múltiple'})[a]||a;
+}
+function statusLabel(s){
+  return ({new:'Nuevo',active:'Activo',done:'Cerrado',pending:'Pendiente',paid:'Pagado'})[s]||s;
+}
+
+function prefilledIntent(area){
+  const map = {
+    arte:'Hola Pía, vi tu obra y me interesa una comisión...',
+    fitness:'Hola Pía, me interesa empezar entrenamiento contigo...',
+    mente:'Hola Pía, me llamó la atención la reprogramación subconsciente...',
+    redes:'Hola Pía, busco que manejes las redes de mi negocio...',
+    multiple:'Hola Pía, me interesan varias áreas...'
+  };
+  return map[area]||'Hola Pía, me interesa tu trabajo...';
+}
+
+/* ==========================================================
+   PUBLIC: lead form + intent + login UI
+========================================================== */
+let publicIntent = '';
+function setIntent(area){
+  publicIntent = area;
+  const sel = document.getElementById('leadArea');
+  if(sel) sel.value = area;
+}
+function submitLead(e){
+  e.preventDefault();
+  const f = e.target;
+  const lead = {
+    id: Date.now(),
+    nombre: f.nombre.value.trim(),
+    contacto: f.contacto.value.trim(),
+    area: f.area.value,
+    mensaje: f.mensaje.value.trim(),
+    status:'new',
+    fecha: new Date().toISOString().slice(0,10),
+    notas:''
+  };
+  S.leads.unshift(lead);
+  save();
+  f.reset();
+  toast('¡Mensaje recibido! Pía te responderá pronto ✦');
+}
+
+function showLogin(){document.getElementById('loginModal').classList.add('show')}
+function hideLogin(){document.getElementById('loginModal').classList.remove('show')}
+function doLogin(e){
+  e.preventDefault();
+  hideLogin();
+  document.getElementById('publicSite').classList.add('hidden');
+  document.getElementById('privateApp').classList.add('show');
+  switchView('dashboard');
+  toast('Bienvenida, Pía ✦');
+}
+function doLogout(){
+  document.getElementById('publicSite').classList.remove('hidden');
+  document.getElementById('privateApp').classList.remove('show');
+  window.scrollTo(0,0);
+}
+
+/* ==========================================================
+   NAVIGATION
+========================================================== */
+function switchView(view){
+  document.querySelectorAll('.nav-item').forEach(n=>{
+    n.classList.toggle('active', n.dataset.view===view);
+  });
+  const sel = document.getElementById('mobileNavSel');
+  if(sel) sel.value = view;
+  const main = document.getElementById('mainContent');
+  main.scrollTop = 0;
+  window.scrollTo(0,0);
+  if(VIEWS[view]) main.innerHTML = VIEWS[view]();
+  else main.innerHTML = `<div style="padding:60px;text-align:center;color:var(--ink-soft)">Vista no disponible</div>`;
+  // re-bind any lazy handlers if needed
+  if(window['_init_'+view]) window['_init_'+view]();
+}
+
+/* ==========================================================
+   UPGRADE MODAL
+========================================================== */
+function showUpgrade(feature, desc, benefits){
+  document.getElementById('upgradeFeature').textContent = feature;
+  document.getElementById('upgradeDesc').textContent = desc || 'Esta es una vista demo con datos ficticios. Para activar este módulo en tu ecosistema real con tus propios datos, contacta a tu asesora Datable.';
+  const ul = document.getElementById('upgradeBenefits');
+  ul.innerHTML = (benefits||[
+    'Activación inmediata en tu cuenta',
+    'Datos reales conectados a tu CRM',
+    'Configuración personalizada',
+    'Soporte de implementación'
+  ]).map(b=>`<li>${b}</li>`).join('');
+  document.getElementById('upgradeModal').classList.add('show');
+}
+function closeUpgrade(){document.getElementById('upgradeModal').classList.remove('show')}
+
+/* ==========================================================
+   VIEWS — todas las vistas como funciones que devuelven HTML
+========================================================== */
+const VIEWS = {};
+
+/* ---------- DASHBOARD ---------- */
+VIEWS.dashboard = function(){
+  const totalLeads = S.leads.length;
+  const newLeads = S.leads.filter(l=>l.status==='new').length;
+  const activeCitas = S.citas.filter(c=>c.estado==='confirmada').length;
+  const ingresoMes = 31500; // demo
+  const recentLeads = S.leads.slice(0,5);
+
+  return `
+    <div class="main-head">
+      <div>
+        <div class="breadcrumb">— Inicio</div>
+        <h1>Buenos días, <span class="it">Pía</span></h1>
+        <p>Tienes ${newLeads} contacto${newLeads===1?'':'s'} nuevo${newLeads===1?'':'s'} y ${activeCitas} citas confirmadas esta semana.</p>
+      </div>
+      <div class="head-actions">
+        <button class="btn-sm ghost" onclick="switchView('agenda')">Ver agenda</button>
+        <button class="btn-sm primary" onclick="switchView('crm')">Abrir CRM</button>
+      </div>
+    </div>
+
+    <div class="kpis">
+      <div class="kpi accent">
+        <div class="l">Contactos nuevos</div>
+        <div class="v it">${newLeads}</div>
+        <div class="d">Esta semana</div>
+      </div>
+      <div class="kpi">
+        <div class="l">Total clientes</div>
+        <div class="v">${totalLeads}</div>
+        <div class="d">+2 vs. mes anterior</div>
+      </div>
+      <div class="kpi">
+        <div class="l">Citas activas</div>
+        <div class="v">${activeCitas}</div>
+        <div class="d">Próximos 7 días</div>
+      </div>
+      <div class="kpi">
+        <div class="l">Ingreso mes 🔒</div>
+        <div class="v" style="color:var(--ink-soft)">$${ingresoMes.toLocaleString('es-MX')}</div>
+        <div class="d warn" onclick="showUpgrade('Reporte financiero','Visualiza ingresos por área, proyecciones, cobros pendientes y comparativos mes a mes.',['Desglose por las 4 áreas','Proyección de ingreso mensual','Cobros pendientes y vencidos','Exportación a Excel/PDF'])" style="cursor:pointer">Demo · ver desbloqueo</div>
+      </div>
+    </div>
+
+    <div class="dash-row">
+      <div class="card">
+        <div class="card-head">
+          <div>
+            <h3>Distribución por área</h3>
+            <div class="card-sub">Clientes activos por línea de servicio</div>
+          </div>
+          <button class="btn-sm ghost" onclick="switchView('crm')">Ver todos →</button>
+        </div>
+        <div class="bar-chart">
+          <div class="bar" style="height:60%" title="Arte"></div>
+          <div class="bar olive" style="height:80%" title="Fitness"></div>
+          <div class="bar ink" style="height:45%" title="Mente"></div>
+          <div class="bar gold" style="height:35%" title="Redes B2B"></div>
+        </div>
+        <div class="bar-labels">
+          <span>Arte</span><span>Fitness</span><span>Mente</span><span>Redes B2B</span>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-head">
+          <h3>Contactos recientes</h3>
+          <button class="btn-sm ghost" onclick="switchView('crm')">Ver →</button>
+        </div>
+        <div class="lst">
+          ${recentLeads.map((l,i)=>`
+            <div class="lst-item" onclick="switchView('crm')">
+              <div class="av ${['a','b','c','d'][i%4]}">${l.nombre.charAt(0)}</div>
+              <div class="ll">
+                <div class="n">${l.nombre}</div>
+                <div class="m">${l.mensaje||'Sin mensaje'}</div>
+              </div>
+              <span class="pill ${l.area}">${areaLabel(l.area)}</span>
+            </div>
+          `).join('')}
+        </div>
+      </div>
+    </div>
+
+    <div class="locked-banner">
+      <div class="lb-icon">✦</div>
+      <div class="lb-text"><b>Tu ecosistema crece contigo.</b> Activa más módulos para monetizar arte, fitness, reprogramación mental y multi-cliente B2B.</div>
+      <button class="btn-sm gold" onclick="showUpgrade('todo el ecosistema','Activa los módulos bloqueados que necesites, en el momento que estés lista. Tu asesora Alexa te guía paso a paso.')">Explorar</button>
+    </div>
+  `;
+};
+
+/* ---------- CRM ---------- */
+let crmFilter = 'all';
+let crmSearch = '';
+
+VIEWS.crm = function(){
+  return `
+    <div class="main-head">
+      <div>
+        <div class="breadcrumb">— Operación</div>
+        <h1>Clientes <span class="it">y prospectos</span></h1>
+        <p>Todos los contactos que llegaron por tu sitio o que registraste manualmente.</p>
+      </div>
+      <div class="head-actions">
+        <button class="btn-sm primary" onclick="addLeadPrompt()">+ Nuevo contacto</button>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="filters">
+        <button class="filt ${crmFilter==='all'?'on':''}" onclick="setCrmFilter('all')">Todos</button>
+        <button class="filt ${crmFilter==='arte'?'on':''}" onclick="setCrmFilter('arte')">🎨 Arte</button>
+        <button class="filt ${crmFilter==='fitness'?'on':''}" onclick="setCrmFilter('fitness')">💪 Fitness</button>
+        <button class="filt ${crmFilter==='mente'?'on':''}" onclick="setCrmFilter('mente')">🧠 Mente</button>
+        <button class="filt ${crmFilter==='redes'?'on':''}" onclick="setCrmFilter('redes')">📱 B2B Redes</button>
+        <button class="filt ${crmFilter==='multiple'?'on':''}" onclick="setCrmFilter('multiple')">✦ Múltiple</button>
+        <input type="text" class="search-box" placeholder="Buscar por nombre…" oninput="setCrmSearch(this.value)" value="${crmSearch}">
+      </div>
+
+      <table class="tabl">
+        <thead>
+          <tr><th>Cliente</th><th>Contacto</th><th>Área</th><th>Estado</th><th>Fecha</th><th></th></tr>
+        </thead>
+        <tbody id="crmRows">
+          ${renderCrmRows()}
+        </tbody>
+      </table>
+    </div>
+  `;
+};
+
+function renderCrmRows(){
+  let arr = S.leads;
+  if(crmFilter!=='all') arr = arr.filter(l=>l.area===crmFilter);
+  if(crmSearch) arr = arr.filter(l=>l.nombre.toLowerCase().includes(crmSearch.toLowerCase()));
+  if(!arr.length) return `<tr><td colspan="6" style="text-align:center;padding:40px;color:var(--ink-soft);font-style:italic">Sin resultados</td></tr>`;
+  return arr.map(l=>`
+    <tr onclick="openLead(${l.id})">
+      <td><b>${l.nombre}</b><div style="font-size:11px;color:var(--ink-soft);margin-top:2px">${l.mensaje?l.mensaje.slice(0,60)+(l.mensaje.length>60?'…':''):'Sin mensaje'}</div></td>
+      <td style="font-size:13px">${l.contacto}</td>
+      <td><span class="pill ${l.area}">${areaLabel(l.area)}</span></td>
+      <td><span class="pill status-${l.status}">${statusLabel(l.status)}</span></td>
+      <td style="font-size:12px;color:var(--ink-soft)">${l.fecha}</td>
+      <td><a href="https://wa.me/${(l.contacto||'').replace(/[^0-9]/g,'')}?text=${encodeURIComponent(prefilledIntent(l.area))}" target="_blank" onclick="event.stopPropagation()" class="btn-sm ghost" style="font-size:11px;padding:6px 12px">WhatsApp</a></td>
+    </tr>
+  `).join('');
+}
+
+function setCrmFilter(f){crmFilter=f;document.getElementById('mainContent').innerHTML=VIEWS.crm()}
+function setCrmSearch(v){crmSearch=v;document.getElementById('crmRows').innerHTML=renderCrmRows()}
+
+function openLead(id){
+  const l = S.leads.find(x=>x.id===id);
+  if(!l) return;
+  const ans = prompt(`📋 ${l.nombre}\nÁrea: ${areaLabel(l.area)}\nContacto: ${l.contacto}\n\nMensaje: ${l.mensaje||'—'}\n\nNotas: ${l.notas||'—'}\n\nCambiar estado a (new/active/done) o escribe nota:`);
+  if(!ans) return;
+  if(['new','active','done','pending'].includes(ans.trim())){l.status=ans.trim();toast('Estado actualizado')}
+  else{l.notas = (l.notas?l.notas+' · ':'')+ans;toast('Nota guardada')}
+  save();
+  document.getElementById('crmRows').innerHTML=renderCrmRows();
+}
+function addLeadPrompt(){
+  const n = prompt('Nombre del contacto:');if(!n)return;
+  const c = prompt('WhatsApp o email:');if(!c)return;
+  const a = prompt('Área (arte / fitness / mente / redes / multiple):','arte');if(!a)return;
+  S.leads.unshift({id:Date.now(),nombre:n,contacto:c,area:a,mensaje:'',status:'new',fecha:new Date().toISOString().slice(0,10),notas:''});
+  save();toast('Contacto agregado');
+  document.getElementById('mainContent').innerHTML=VIEWS.crm();
+}
+
+/* ---------- AGENDA ---------- */
+VIEWS.agenda = function(){
+  const dias = ['LUN 5','MAR 6','MIÉ 7','JUE 8','VIE 9','SÁB 10','DOM 11'];
+  const fechas = ['2026-05-05','2026-05-06','2026-05-07','2026-05-08','2026-05-09','2026-05-10','2026-05-11'];
+  const slots = ['09:00','10:00','11:00','12:00','17:00','18:00','19:00'];
+
+  return `
+    <div class="main-head">
+      <div>
+        <div class="breadcrumb">— Operación</div>
+        <h1>Agenda <span class="it">1-a-1</span></h1>
+        <p>Sesiones de fitness y reprogramación. Tus clientes reservan desde tu sitio.</p>
+      </div>
+      <div class="head-actions">
+        <button class="btn-sm ghost" onclick="showUpgrade('Pago integrado','Cobra automáticamente al reservar (Stripe + OXXO Pay). Ahorra el seguimiento de pagos manual.')">🔒 Pago integrado</button>
+        <button class="btn-sm primary" onclick="newCitaPrompt()">+ Nueva cita</button>
+      </div>
+    </div>
+
+    <div class="card">
+      <h3>Semana del 5 al 11 de mayo</h3>
+      <div class="card-sub">Click en una cita para gestionar · click en hueco para reservar manualmente</div>
+      <div class="cal">
+        ${dias.map((d,i)=>{
+          const fecha = fechas[i];
+          const cellSlots = slots.map(h=>{
+            const cita = S.citas.find(c=>c.fecha===fecha && c.hora===h);
+            if(cita){
+              return `<div class="slot ${cita.tipo}" onclick="openCita(${cita.id})">${h} · ${cita.nombre.split(' ')[0]}</div>`;
+            }
+            return `<div class="slot empty" onclick="quickBook('${fecha}','${h}')">${h}</div>`;
+          }).join('');
+          return `<div class="cal-day"><div class="dn">${d.split(' ')[1]}</div><div class="dl">${d.split(' ')[0]}</div>${cellSlots}</div>`;
+        }).join('')}
+      </div>
+    </div>
+
+    <div style="margin-top:20px">
+      <h3 class="serif" style="font-size:22px;margin-bottom:14px">Próximas citas confirmadas</h3>
+      <div class="lst">
+        ${S.citas.map((c,i)=>`
+          <div class="lst-item">
+            <div class="av ${['a','b','c','d'][i%4]}">${c.nombre.charAt(0)}</div>
+            <div class="ll">
+              <div class="n">${c.nombre}</div>
+              <div class="m">${c.fecha} · ${c.hora} · ${c.tipo==='fitness'?'Fitness':c.tipo==='mente'?'Reprogramación':'Sesión'}</div>
+            </div>
+            <span class="pill status-${c.pago==='pagado'?'paid':'pending'}">${c.pago}</span>
+            <a href="https://wa.me/${(S.leads.find(l=>l.id===c.clienteId)?.contacto||'').replace(/[^0-9]/g,'')}?text=Hola%20${encodeURIComponent(c.nombre.split(' ')[0])},%20te%20confirmo%20nuestra%20cita%20del%20${c.fecha}%20a%20las%20${c.hora}." target="_blank" class="btn-sm ghost" style="font-size:11px;padding:6px 12px">WhatsApp</a>
+          </div>
+        `).join('')}
+      </div>
+    </div>
+  `;
+};
+
+function quickBook(fecha,hora){
+  const n = prompt(`Reservar ${fecha} a las ${hora}\n\nNombre del cliente:`);if(!n)return;
+  const t = prompt('Tipo (fitness / mente):','fitness');if(!t)return;
+  S.citas.push({id:Date.now(),clienteId:0,nombre:n,tipo:t,fecha,hora,estado:'pendiente',pago:'pendiente'});
+  save();toast('Cita reservada');
+  document.getElementById('mainContent').innerHTML=VIEWS.agenda();
+}
+function openCita(id){
+  const c = S.citas.find(x=>x.id===id);if(!c)return;
+  const ans = prompt(`${c.nombre}\n${c.fecha} ${c.hora} · ${c.tipo}\nEstado: ${c.estado}\nPago: ${c.pago}\n\nEscribir 'pagado' / 'pendiente' / 'cancelar' / nota:`);
+  if(!ans)return;
+  if(ans==='pagado'||ans==='pendiente') c.pago=ans;
+  else if(ans==='cancelar'){S.citas = S.citas.filter(x=>x.id!==id);toast('Cita cancelada')}
+  save();
+  document.getElementById('mainContent').innerHTML=VIEWS.agenda();
+}
+function newCitaPrompt(){
+  const n=prompt('Nombre cliente:');if(!n)return;
+  const f=prompt('Fecha (YYYY-MM-DD):','2026-05-08');if(!f)return;
+  const h=prompt('Hora (HH:MM):','17:00');if(!h)return;
+  const t=prompt('Tipo (fitness/mente):','fitness');if(!t)return;
+  S.citas.push({id:Date.now(),clienteId:0,nombre:n,tipo:t,fecha:f,hora:h,estado:'confirmada',pago:'pendiente'});
+  save();toast('Cita creada');
+  document.getElementById('mainContent').innerHTML=VIEWS.agenda();
+}
+
+/* ---------- PORTAFOLIO ---------- */
+VIEWS.portafolio = function(){
+  return `
+    <div class="main-head">
+      <div>
+        <div class="breadcrumb">— Arte</div>
+        <h1>Portafolio <span class="it">de obra</span></h1>
+        <p>Catálogo público. Cada obra muestra el botón "Solicitar comisión" en tu sitio.</p>
+      </div>
+      <div class="head-actions">
+        <button class="btn-sm ghost" onclick="showUpgrade('Tienda con checkout','Convierte tu portafolio en una tienda real con cobro Stripe + OXXO. Tus clientes pagan en línea.')">🔒 Activar tienda</button>
+        <button class="btn-sm primary" onclick="addObraPrompt()">+ Subir obra</button>
+      </div>
+    </div>
+
+    <div class="port-grid">
+      ${S.obras.map(o=>`
+        <div class="port-card" onclick="openObra(${o.id})">
+          <div class="port-thumb ${o.color}">${o.titulo.charAt(0)}</div>
+          <div class="port-info">
+            <div class="pt">${o.titulo}</div>
+            <div class="ps">${o.tecnica} · ${o.dim}</div>
+            ${o.precio?`<div class="pp">$${o.precio.toLocaleString('es-MX')} MXN</div>`:`<div class="pp" style="color:var(--gold)">A cotizar</div>`}
+            <div style="margin-top:6px"><span class="pill ${o.disp==='vendida'?'status-done':o.disp==='comisión'?'status-pending':'status-active'}">${o.disp}</span></div>
+          </div>
+        </div>
+      `).join('')}
+    </div>
+  `;
+};
+function openObra(id){
+  const o = S.obras.find(x=>x.id===id);if(!o)return;
+  const ans = prompt(`${o.titulo}\n${o.tecnica} · ${o.dim}\nPrecio: $${o.precio}\nDisponibilidad: ${o.disp}\n\n(Escribir nuevo precio numérico, 'vender', o cancelar)`);
+  if(!ans)return;
+  if(!isNaN(parseInt(ans))){o.precio=parseInt(ans);toast('Precio actualizado')}
+  else if(ans==='vender'){o.disp='vendida';toast('Marcada como vendida')}
+  save();
+  document.getElementById('mainContent').innerHTML=VIEWS.portafolio();
+}
+function addObraPrompt(){
+  const t = prompt('Título de la obra:');if(!t)return;
+  const tec = prompt('Técnica:','Óleo');if(!tec)return;
+  const d = prompt('Dimensiones:','60x80 cm');if(!d)return;
+  const p = parseInt(prompt('Precio MXN (0 si es a cotizar):','5000'))||0;
+  const colors = ['gi-1','gi-2','gi-3','gi-4','gi-5','gi-6','gi-7','gi-8'];
+  S.obras.unshift({id:Date.now(),titulo:t,tecnica:tec,dim:d,precio:p,disp:p?'disponible':'comisión',color:colors[Math.floor(Math.random()*colors.length)]});
+  save();toast('Obra agregada');
+  document.getElementById('mainContent').innerHTML=VIEWS.portafolio();
+}
+
+/* ---------- B2B (1 cliente activo) ---------- */
+VIEWS.b2b = function(){
+  const c = S.b2bClient;
+  const aprobados = c.contenido.filter(x=>x.estado==='aprobado').length;
+  const pendientes = c.contenido.filter(x=>x.estado==='pendiente').length;
+  const publicados = c.contenido.filter(x=>x.estado==='publicado').length;
+
+  return `
+    <div class="main-head">
+      <div>
+        <div class="breadcrumb">— Servicio B2B</div>
+        <h1>Redes <span class="it">para clientes</span></h1>
+        <p>Gestiona el contenido y la estrategia de los negocios que atiendes.</p>
+      </div>
+      <div class="head-actions">
+        <button class="btn-sm gold" onclick="showUpgrade('Multi-cliente B2B','Atiende N clientes a la vez. Cada cuenta con su propio calendario, banco de contenido y reportes.',['Cuentas ilimitadas','Dashboard consolidado','Facturación recurrente automatizada','Métricas comparativas entre clientes'])">🔒 Agregar más clientes</button>
+      </div>
+    </div>
+
+    <div class="b2b-client-card">
+      <div class="b-tag">Cliente activo · 01</div>
+      <h3>${c.nombre}</h3>
+      <div style="font-size:13px;color:rgba(242,234,216,.7);margin-top:4px">${c.plan} · Desde ${c.desde}</div>
+      <div class="b2b-stats">
+        <div class="b2b-stat"><div class="l">Tarifa mensual</div><div class="v">$${c.tarifa.toLocaleString('es-MX')}</div></div>
+        <div class="b2b-stat"><div class="l">Aprobados</div><div class="v">${aprobados}</div></div>
+        <div class="b2b-stat"><div class="l">Pendientes</div><div class="v">${pendientes}</div></div>
+        <div class="b2b-stat"><div class="l">Publicados</div><div class="v">${publicados}</div></div>
+      </div>
+    </div>
+
+    <div class="editor-row">
+      <div class="card">
+        <div class="card-head">
+          <h3>Calendario editorial</h3>
+          <button class="btn-sm primary" onclick="addB2BContent()">+ Pieza</button>
+        </div>
+        <div class="lst">
+          ${c.contenido.map((p,i)=>`
+            <div class="lst-item" onclick="toggleB2BContent(${p.id})">
+              <div class="av ${['a','b','c','d'][i%4]}">${p.plataforma==='Instagram'?'IG':p.plataforma==='Facebook'?'FB':'X'}</div>
+              <div class="ll">
+                <div class="n">${p.titulo}</div>
+                <div class="m">${p.plataforma} · ${p.fecha}</div>
+              </div>
+              <span class="pill status-${p.estado==='aprobado'?'paid':p.estado==='pendiente'?'pending':'done'}">${p.estado}</span>
+            </div>
+          `).join('')}
+        </div>
+      </div>
+
+      <div class="card">
+        <h3>Notas del cliente</h3>
+        <div class="card-sub">Brief, tono de voz, indicaciones</div>
+        <div style="background:var(--cream);border-radius:12px;padding:16px;font-size:13.5px;color:var(--ink-soft);line-height:1.6">
+          <p style="margin-bottom:10px"><b style="color:var(--ink)">Tono:</b> cercano, cálido, regional. Evitar formalidad.</p>
+          <p style="margin-bottom:10px"><b style="color:var(--ink)">Hashtags base:</b> #CafeVerdeBahia #BahiaDeBanderas #CafeDeOrigen</p>
+          <p style="margin-bottom:10px"><b style="color:var(--ink)">No mencionar:</b> precios en posts orgánicos. Solo en stories.</p>
+          <p><b style="color:var(--ink)">Reuniones:</b> jueves 11am quincenal por videollamada.</p>
+        </div>
+        <div style="margin-top:18px;padding-top:18px;border-top:1px solid rgba(42,26,16,.08)">
+          <div style="font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--ink-soft);margin-bottom:8px">Métricas básicas (último mes)</div>
+          <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:10px">
+            <div><div style="font-family:'Fraunces',serif;font-size:24px;font-weight:300">+312</div><div style="font-size:10px;color:var(--ink-soft);letter-spacing:.1em;text-transform:uppercase">Followers</div></div>
+            <div><div style="font-family:'Fraunces',serif;font-size:24px;font-weight:300">8.4%</div><div style="font-size:10px;color:var(--ink-soft);letter-spacing:.1em;text-transform:uppercase">Engagement</div></div>
+            <div><div onclick="showUpgrade('Reportes avanzados','Métricas detalladas y reportes automatizados mensuales para tus clientes.')" style="font-family:'Fraunces',serif;font-size:24px;font-weight:300;cursor:pointer;color:var(--gold)">🔒</div><div style="font-size:10px;color:var(--ink-soft);letter-spacing:.1em;text-transform:uppercase">Más datos</div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="add-client-cta" onclick="showUpgrade('Multi-cliente B2B','Estás en plan de 1 cliente. Activa multi-cliente para escalar tu servicio sin límites.',['Atender N clientes simultáneos','Dashboard consolidado','Cobro recurrente automatizado','Reportes comparativos'])" style="margin-top:18px">
+      <div class="ai">🔒</div>
+      <div class="at">Agregar otro cliente B2B</div>
+      <div class="as">Disponible al desbloquear plan multi-cliente</div>
+    </div>
+  `;
+};
+function toggleB2BContent(id){
+  const p = S.b2bClient.contenido.find(x=>x.id===id);if(!p)return;
+  const next = {pendiente:'aprobado',aprobado:'publicado',publicado:'pendiente'};
+  p.estado = next[p.estado];save();
+  document.getElementById('mainContent').innerHTML=VIEWS.b2b();
+}
+function addB2BContent(){
+  const t = prompt('Título de la pieza:');if(!t)return;
+  const p = prompt('Plataforma (Instagram/Facebook):','Instagram');if(!p)return;
+  const f = prompt('Fecha (YYYY-MM-DD):','2026-05-12');if(!f)return;
+  S.b2bClient.contenido.push({id:Date.now(),titulo:t,plataforma:p,estado:'pendiente',fecha:f});
+  save();
+  document.getElementById('mainContent').innerHTML=VIEWS.b2b();
+}
+
+/* ==========================================================
+   VISTAS BLOQUEADAS — DEMOS POBLADAS
+========================================================== */
+
+/* Helper: encabezado de demo */
+function lockedHead(area, title, italic, sub){
+  return `
+    <div class="main-head">
+      <div>
+        <div class="breadcrumb" style="color:var(--gold)">— ${area} · DEMO BLOQUEADA</div>
+        <h1>${title} <span class="it">${italic}</span></h1>
+        <p>${sub}</p>
+      </div>
+      <div class="head-actions">
+        <button class="btn-sm gold" onclick="showUpgrade('${title} ${italic}','Esta es una vista demo con datos ficticios. Desbloquea este módulo para conectar tus datos reales.')">🔒 Desbloquear</button>
+      </div>
+    </div>
+  `;
+}
+
+/* ---------- TIENDA ONLINE ---------- */
+VIEWS.tienda = function(){
+  return `
+    ${lockedHead('Arte','Tienda','online con checkout','Vende obra original con cobro Stripe + OXXO. Demo con datos ficticios.')}
+    <div class="kpis">
+      <div class="kpi accent"><div class="l">Ventas del mes</div><div class="v it">$48,200</div><div class="d">12 transacciones</div></div>
+      <div class="kpi"><div class="l">Visitantes</div><div class="v">2,847</div><div class="d">+22% vs. mes anterior</div></div>
+      <div class="kpi"><div class="l">Conversión</div><div class="v">0.42%</div><div class="d">Sobre visita única</div></div>
+      <div class="kpi"><div class="l">Carrito promedio</div><div class="v">$4,016</div><div class="d">Acumulado</div></div>
+    </div>
+    <div class="card demo-overlay" onclick="showUpgrade('Tienda online','Activa el checkout real para tu tienda. Stripe + OXXO Pay configurados.',['Cobros con tarjeta y OXXO','Carrito de compra completo','Inventario sincronizado','Recibos automáticos por email'])">
+      <h3>Pedidos recientes (datos demo)</h3>
+      <table class="tabl" style="margin-top:14px">
+        <thead><tr><th>Cliente</th><th>Obra</th><th>Monto</th><th>Estado</th><th>Fecha</th></tr></thead>
+        <tbody>
+          <tr><td><b>Sandra Mejía</b></td><td>Raíces ardientes</td><td>$18,000</td><td><span class="pill status-paid">pagado</span></td><td>2026-05-03</td></tr>
+          <tr><td><b>Carlos Iturbe</b></td><td>Verde adentro</td><td>$9,500</td><td><span class="pill status-paid">pagado</span></td><td>2026-05-02</td></tr>
+          <tr><td><b>Mireya Soto</b></td><td>Print · Luz oblicua A3</td><td>$1,200</td><td><span class="pill status-pending">enviar</span></td><td>2026-05-01</td></tr>
+          <tr><td><b>Diego Hernández</b></td><td>Sombra propia</td><td>$3,200</td><td><span class="pill status-paid">pagado</span></td><td>2026-04-29</td></tr>
+          <tr><td><b>Karla Vega</b></td><td>Print · Rosa sobre niebla A2</td><td>$1,800</td><td><span class="pill status-paid">pagado</span></td><td>2026-04-27</td></tr>
+        </tbody>
+      </table>
+    </div>
+  `;
+};
+
+/* ---------- PRINTS / MERCH ---------- */
+VIEWS.prints = function(){
+  return `
+    ${lockedHead('Arte','Prints','y merchandising','Reproducciones limitadas, tazas, playeras con tu obra. Inventario y stock en tiempo real.')}
+    <div class="kpis">
+      <div class="kpi accent"><div class="l">SKUs activos</div><div class="v it">23</div><div class="d">Multi-formato</div></div>
+      <div class="kpi"><div class="l">Stock total</div><div class="v">186</div><div class="d">Unidades</div></div>
+      <div class="kpi"><div class="l">Vendidos mes</div><div class="v">42</div><div class="d">+18 vs. anterior</div></div>
+      <div class="kpi"><div class="l">Margen promedio</div><div class="v">68%</div><div class="d">Después de impresión</div></div>
+    </div>
+    <div class="card demo-overlay" onclick="showUpgrade('Prints / Merch','Activa el catálogo de prints y merchandising con control de stock automatizado.')">
+      <h3>Catálogo de prints (demo)</h3>
+      <div class="content-grid" style="margin-top:14px">
+        ${[
+          {t:'Raíces ardientes',c:'gi-1',v:'A3 · $1,200',s:'18 en stock'},
+          {t:'Verde adentro',c:'gi-2',v:'A2 · $1,800',s:'12 en stock'},
+          {t:'Dorado nómada',c:'gi-3',v:'A4 · $850',s:'25 en stock'},
+          {t:'Rosa sobre niebla',c:'gi-4',v:'A3 · $1,200',s:'5 en stock'},
+          {t:'Taza · Sombra',c:'gi-5',v:'$320',s:'42 en stock'},
+          {t:'Playera · Luz',c:'gi-6',v:'$580',s:'30 en stock'}
+        ].map(p=>`
+          <div class="content-tile">
+            <div class="ct-img ${p.c}" style="font-size:42px;color:rgba(255,255,255,.7)">${p.t.charAt(0)}</div>
+            <div class="ct-info"><div class="ctt">${p.t}</div><div class="cts">${p.v}</div><div style="font-size:10px;color:var(--olive);margin-top:4px;font-weight:600">${p.s}</div></div>
+          </div>
+        `).join('')}
+      </div>
+    </div>
+  `;
+};
+
+/* ---------- WORKSHOPS ---------- */
+VIEWS.workshops = function(){
+  return `
+    ${lockedHead('Arte','Workshops','presenciales','Talleres con venta de boletos. Cupos limitados y recordatorios automáticos.')}
+    <div class="kpis">
+      <div class="kpi accent"><div class="l">Próximo workshop</div><div class="v it" style="font-size:24px">Acuarela botánica</div><div class="d">Sáb 17 mayo · 10am</div></div>
+      <div class="kpi"><div class="l">Boletos vendidos</div><div class="v">14/16</div><div class="d">87% ocupación</div></div>
+      <div class="kpi"><div class="l">Ingreso confirmado</div><div class="v">$11,200</div><div class="d">$800 × 14</div></div>
+      <div class="kpi"><div class="l">Lista de espera</div><div class="v">8</div><div class="d">Personas</div></div>
+    </div>
+    <div class="card demo-overlay" onclick="showUpgrade('Workshops','Vende boletos online para tus talleres presenciales y online.')">
+      <h3>Próximos talleres (demo)</h3>
+      <div class="lst" style="margin-top:14px">
+        <div class="lst-item"><div class="av a">A</div><div class="ll"><div class="n">Acuarela botánica · Iniciación</div><div class="m">Sáb 17 mayo · 10am-2pm · 14 inscritas</div></div><span class="pill status-active">Casi lleno</span></div>
+        <div class="lst-item"><div class="av b">M</div><div class="ll"><div class="n">Muralismo creativo · Intermedio</div><div class="m">Sáb 31 mayo · 9am-3pm · 8 inscritas</div></div><span class="pill status-paid">Disponible</span></div>
+        <div class="lst-item"><div class="av c">C</div><div class="ll"><div class="n">Carboncillo expresivo</div><div class="m">Dom 14 junio · 11am-2pm · 6 inscritas</div></div><span class="pill status-paid">Disponible</span></div>
+        <div class="lst-item"><div class="av d">O</div><div class="ll"><div class="n">Óleo · introducción al realismo</div><div class="m">Sáb 28 junio · 10am-4pm · 0 inscritas</div></div><span class="pill status-new">Nuevo</span></div>
+      </div>
+    </div>
+  `;
+};
+
+/* ---------- COHORTE FITNESS ---------- */
+VIEWS['cohorte-fit'] = function(){
+  return `
+    ${lockedHead('Fitness','Programa','de transformación 12 semanas','Cohorte de transformación con drip de contenido, comunidad y seguimiento.')}
+    <div class="kpis">
+      <div class="kpi accent"><div class="l">Cohorte actual</div><div class="v it">30</div><div class="d">Inscritas activas</div></div>
+      <div class="kpi"><div class="l">Semana en curso</div><div class="v">5/12</div><div class="d">Avance grupal 42%</div></div>
+      <div class="kpi"><div class="l">Ingreso cohorte</div><div class="v">$89,400</div><div class="d">$2,980 × 30</div></div>
+      <div class="kpi"><div class="l">Retención</div><div class="v">96%</div><div class="d">29 de 30 activas</div></div>
+    </div>
+    <div class="dash-row">
+      <div class="card demo-overlay" onclick="showUpgrade('Cohorte Fitness','Activa programas de transformación con cohortes, landing y checkout completo.',['Inscripciones automáticas con cobro','Drip de contenido por semana','Grupo privado de comunidad','Tracking de avance individual'])">
+        <h3>Inscritas en cohorte mayo (demo)</h3>
+        <div class="lst" style="margin-top:14px;max-height:340px;overflow:auto">
+          ${['Renata Cabañas','Sandra Mejía','Mireya Soto','Karla Vega','Lucía Acevedo','Daniela Ríos','Paula Castro','Andrea Mendoza','Carolina Iglesias','Patricia Núñez'].map((n,i)=>`
+            <div class="lst-item"><div class="av ${['a','b','c','d'][i%4]}">${n.charAt(0)}</div><div class="ll"><div class="n">${n}</div><div class="m">Semana 5 · ${Math.floor(Math.random()*30+60)}% adherencia</div></div><span class="pill status-paid">Activa</span></div>
+          `).join('')}
+        </div>
+      </div>
+      <div class="card">
+        <h3>Calendario del programa</h3>
+        <div class="card-sub">12 semanas · drip automatizado</div>
+        <div style="display:flex;flex-direction:column;gap:8px;margin-top:14px">
+          ${[1,2,3,4,5,6,7,8,9,10,11,12].map(s=>`
+            <div style="display:flex;align-items:center;gap:10px;padding:8px 12px;border-radius:8px;${s<=5?'background:rgba(122,132,113,.18)':'background:rgba(42,26,16,.04)'}">
+              <div style="font-family:'Fraunces',serif;font-style:italic;width:24px;font-size:13px">${s}</div>
+              <div style="flex:1;font-size:12.5px;${s<=5?'':'color:var(--ink-soft)'}">Sem ${s}: ${['Activación','Bases','Fuerza inicial','Carga progresiva','Hábitos','Adaptación','Pico','Descarga','Volumen','Definición','Mental','Cierre'][s-1]}</div>
+              ${s<=5?`<span style="font-size:10px;color:var(--olive);font-weight:600">✓</span>`:s===6?`<span class="pill status-pending">Próxima</span>`:''}
+            </div>
+          `).join('')}
+        </div>
+      </div>
+    </div>
+  `;
+};
+
+/* ---------- MEMBRESÍA FITNESS ---------- */
+VIEWS['memb-fit'] = function(){
+  return `
+    ${lockedHead('Fitness','Membresía','mensual recurrente','Acceso continuo a tu biblioteca de rutinas, comunidad y nuevas piezas cada semana.')}
+    <div class="kpis">
+      <div class="kpi accent"><div class="l">Suscriptoras activas</div><div class="v it">87</div><div class="d">+12 este mes</div></div>
+      <div class="kpi"><div class="l">MRR</div><div class="v">$34,800</div><div class="d">$400 × 87</div></div>
+      <div class="kpi"><div class="l">Churn mensual</div><div class="v">3.2%</div><div class="d">Bajo</div></div>
+      <div class="kpi"><div class="l">Rutinas en biblioteca</div><div class="v">62</div><div class="d">+1 semanal</div></div>
+    </div>
+    <div class="card demo-overlay" onclick="showUpgrade('Membresía Fitness','Activa el modelo de suscripción mensual con biblioteca de contenido y comunidad.')">
+      <h3>Biblioteca de rutinas (demo)</h3>
+      <div class="content-grid" style="margin-top:14px">
+        ${['Full body principiante','Tren superior fuerza','Tren inferior glúteos','HIIT 20 min','Core estabilidad','Movilidad activa','Espalda y postura','Piernas y core','Brazos definición','Cardio steady','Yoga de fuerza','Estiramiento profundo'].map((r,i)=>`
+          <div class="content-tile">
+            <div class="ct-img" style="background:linear-gradient(135deg,#7A8471,#5C6650);color:rgba(255,255,255,.7);font-size:32px">${['🏋','💪','🦵','🔥','◐','◑','✦','◇','◈','♥','○','∞'][i]}</div>
+            <div class="ct-info"><div class="ctt">${r}</div><div class="cts">${20+i*3} min · ${i<4?'Principiante':i<8?'Intermedio':'Avanzado'}</div></div>
+          </div>
+        `).join('')}
+      </div>
+    </div>
+  `;
+};
+
+/* ---------- COHORTE MENTE ---------- */
+VIEWS['cohorte-mente'] = function(){
+  return `
+    ${lockedHead('Mente','Programa guiado','de 60 días','Reprogramación subconsciente en cohorte. Tu producto bandera de transformación interior.')}
+    <div class="kpis">
+      <div class="kpi accent"><div class="l">Cohorte abril</div><div class="v it">22</div><div class="d">En proceso</div></div>
+      <div class="kpi"><div class="l">Lista de espera</div><div class="v">38</div><div class="d">Cohorte junio</div></div>
+      <div class="kpi"><div class="l">Ingreso cohorte</div><div class="v">$110,000</div><div class="d">$5,000 × 22</div></div>
+      <div class="kpi"><div class="l">NPS</div><div class="v">9.4</div><div class="d">Satisfacción</div></div>
+    </div>
+    <div class="dash-row">
+      <div class="card demo-overlay" onclick="showUpgrade('Programa Mente 60 días','Estructura, lanza y cobra tu programa estrella de reprogramación subconsciente.',['Cohorte completo en 60 días','Sesiones grupales en vivo','Material descargable','Comunidad privada'])">
+        <h3>Participantes activas (demo)</h3>
+        <div class="lst" style="margin-top:14px;max-height:300px;overflow:auto">
+          ${['Lucía Pérez','Adriana Gómez','Bianca Olmedo','Carolina Suárez','Daniela Tovar','Esmeralda Ruiz','Fabiola Cano','Gabriela Vilchis','Hilda Torres','Isabel Ramírez','Jessica Aldana','Karen Méndez'].map((n,i)=>`
+            <div class="lst-item"><div class="av ${['a','b','c','d'][i%4]}">${n.charAt(0)}</div><div class="ll"><div class="n">${n}</div><div class="m">Día ${Math.floor(Math.random()*40+1)}/60 · Última sesión completada</div></div><span class="pill status-paid">Activa</span></div>
+          `).join('')}
+        </div>
+      </div>
+      <div class="card">
+        <h3>Sesiones programadas</h3>
+        <div class="lst" style="margin-top:14px">
+          <div class="lst-item"><div class="av c">G</div><div class="ll"><div class="n">Sesión grupal · Semana 5</div><div class="m">Mié 7 mayo · 8pm · 22 confirmadas</div></div></div>
+          <div class="lst-item"><div class="av c">G</div><div class="ll"><div class="n">Q&A en vivo · Patrones</div><div class="m">Sáb 10 mayo · 10am · 18 confirmadas</div></div></div>
+          <div class="lst-item"><div class="av c">G</div><div class="ll"><div class="n">Sesión grupal · Semana 6</div><div class="m">Mié 14 mayo · 8pm</div></div></div>
+        </div>
+      </div>
+    </div>
+  `;
+};
+
+/* ---------- AUDIOS ---------- */
+VIEWS.audios = function(){
+  return `
+    ${lockedHead('Mente','Biblioteca','de audios y meditaciones','Vende audios sueltos o por pack. Producto pasivo perfecto para escalar.')}
+    <div class="kpis">
+      <div class="kpi accent"><div class="l">Audios publicados</div><div class="v it">34</div><div class="d">+3 este mes</div></div>
+      <div class="kpi"><div class="l">Descargas mes</div><div class="v">486</div><div class="d">Ingreso pasivo</div></div>
+      <div class="kpi"><div class="l">Ingreso pasivo</div><div class="v">$24,300</div><div class="d">Sin tu intervención</div></div>
+      <div class="kpi"><div class="l">Pack más vendido</div><div class="v" style="font-size:22px">Liberar duelo</div><div class="d">142 ventas</div></div>
+    </div>
+    <div class="card demo-overlay" onclick="showUpgrade('Biblioteca de audios','Activa el catálogo descargable de audios y meditaciones, con cobro automático.')">
+      <h3>Catálogo (demo)</h3>
+      <div class="content-grid" style="margin-top:14px">
+        ${[
+          {t:'Liberar duelo',d:'18 min',p:'$120',c:'#2A1A10'},
+          {t:'Reprogramar abundancia',d:'22 min',p:'$120',c:'#B5874A'},
+          {t:'Sanar la niña interior',d:'25 min',p:'$150',c:'#D9806B'},
+          {t:'Meditación matutina',d:'12 min',p:'$80',c:'#7A8471'},
+          {t:'Pack · Autoestima',d:'5 audios',p:'$480',c:'#C25535'},
+          {t:'Pack · Manifestación',d:'7 audios',p:'$680',c:'#9A3F23'}
+        ].map(a=>`
+          <div class="content-tile">
+            <div class="ct-img" style="background:${a.c};color:rgba(255,255,255,.7);font-family:'Fraunces',serif;font-style:italic;font-size:42px">♪</div>
+            <div class="ct-info"><div class="ctt">${a.t}</div><div class="cts">${a.d}</div><div style="color:var(--terracotta);font-weight:600;font-size:13px;margin-top:4px">${a.p}</div></div>
+          </div>
+        `).join('')}
+      </div>
+    </div>
+  `;
+};
+
+/* ---------- MEMBRESÍA MENTE ---------- */
+VIEWS['memb-mente'] = function(){
+  return `
+    ${lockedHead('Mente','Círculo','mensual de transformación','Membresía con meditación nueva semanal y círculo grupal en vivo. Recurrencia perfecta.')}
+    <div class="kpis">
+      <div class="kpi accent"><div class="l">Suscriptoras</div><div class="v it">54</div><div class="d">Círculo activo</div></div>
+      <div class="kpi"><div class="l">MRR</div><div class="v">$32,400</div><div class="d">$600 × 54</div></div>
+      <div class="kpi"><div class="l">Asistencia círculo</div><div class="v">78%</div><div class="d">Promedio en vivo</div></div>
+      <div class="kpi"><div class="l">Permanencia avg</div><div class="v">8.4 m</div><div class="d">Meses</div></div>
+    </div>
+    <div class="card demo-overlay" onclick="showUpgrade('Círculo mensual','Tu comunidad recurrente. La línea de ingreso más estable de tu ecosistema.',['Cobro mensual automatizado','Calendario de círculos en vivo','Biblioteca exclusiva creciente','Comunidad privada'])">
+      <h3>Próximos círculos en vivo (demo)</h3>
+      <div class="lst" style="margin-top:14px">
+        <div class="lst-item"><div class="av c">○</div><div class="ll"><div class="n">Círculo de mayo · Patrones heredados</div><div class="m">Sáb 17 mayo · 10am · 42 confirmadas</div></div><span class="pill status-active">Próximo</span></div>
+        <div class="lst-item"><div class="av c">○</div><div class="ll"><div class="n">Q&A íntimo · Solo miembros</div><div class="m">Mié 21 mayo · 8pm</div></div></div>
+        <div class="lst-item"><div class="av c">○</div><div class="ll"><div class="n">Meditación guiada en vivo</div><div class="m">Dom 25 mayo · 9am</div></div></div>
+        <div class="lst-item"><div class="av c">○</div><div class="ll"><div class="n">Círculo de junio · Abundancia</div><div class="m">Sáb 14 junio · 10am</div></div></div>
+      </div>
+    </div>
+  `;
+};
+
+/* ---------- B2B MULTI-CLIENTE ---------- */
+VIEWS['b2b-multi'] = function(){
+  return `
+    ${lockedHead('B2B','Dashboard','multi-cliente','Atiende N clientes a la vez sin perder calidad. Dashboard consolidado de toda tu cartera B2B.')}
+    <div class="kpis">
+      <div class="kpi accent"><div class="l">Clientes activos</div><div class="v it">7</div><div class="d">Cartera completa</div></div>
+      <div class="kpi"><div class="l">MRR consolidado</div><div class="v">$58,200</div><div class="d">+2 nuevos este mes</div></div>
+      <div class="kpi"><div class="l">Piezas pendientes</div><div class="v">23</div><div class="d">Aprobaciones</div></div>
+      <div class="kpi"><div class="l">Reportes por enviar</div><div class="v">3</div><div class="d">Cierre mensual</div></div>
+    </div>
+    <div class="card demo-overlay" onclick="showUpgrade('Multi-cliente B2B','Escala tu servicio de redes sin techo. Tu mayor línea de ingreso recurrente.',['Cuentas ilimitadas','Cobro recurrente automatizado','Aprobaciones desde un solo panel','Reportes mensuales en 1 clic'])">
+      <h3>Cartera de clientes B2B (demo)</h3>
+      <table class="tabl" style="margin-top:14px">
+        <thead><tr><th>Cliente</th><th>Plan</th><th>MRR</th><th>Piezas mes</th><th>Estado</th></tr></thead>
+        <tbody>
+          <tr><td><b>Café Verde Bahía</b></td><td>Intermedio</td><td>$8,500</td><td>16/20</td><td><span class="pill status-paid">Al día</span></td></tr>
+          <tr><td><b>Estética Loto Blanco</b></td><td>Básico</td><td>$5,500</td><td>12/12</td><td><span class="pill status-paid">Al día</span></td></tr>
+          <tr><td><b>Restaurante La Cumbre</b></td><td>Premium</td><td>$14,000</td><td>22/30</td><td><span class="pill status-pending">3 por aprobar</span></td></tr>
+          <tr><td><b>Inmobiliaria Bahía</b></td><td>Intermedio</td><td>$8,500</td><td>14/20</td><td><span class="pill status-paid">Al día</span></td></tr>
+          <tr><td><b>Tienda Concepto Mar</b></td><td>Básico</td><td>$5,500</td><td>11/12</td><td><span class="pill status-paid">Al día</span></td></tr>
+          <tr><td><b>Clínica Dental Sonríe</b></td><td>Intermedio</td><td>$8,500</td><td>13/20</td><td><span class="pill status-pending">Reporte</span></td></tr>
+          <tr><td><b>Hotel Boutique Anclote</b></td><td>Premium</td><td>$14,000</td><td>9/30</td><td><span class="pill status-new">Nuevo · onboarding</span></td></tr>
+        </tbody>
+      </table>
+    </div>
+  `;
+};
+
+/* ---------- PAUTA ---------- */
+VIEWS.pauta = function(){
+  return `
+    ${lockedHead('B2B','Gestión','de pauta publicitaria','Administra el presupuesto de ads de tus clientes y cobra fee de gestión.')}
+    <div class="kpis">
+      <div class="kpi accent"><div class="l">Ad spend mes</div><div class="v it">$148K</div><div class="d">Total clientes</div></div>
+      <div class="kpi"><div class="l">Tu fee gestión</div><div class="v">$22,200</div><div class="d">15% promedio</div></div>
+      <div class="kpi"><div class="l">CPM promedio</div><div class="v">$28</div><div class="d">Meta + IG</div></div>
+      <div class="kpi"><div class="l">Campañas activas</div><div class="v">11</div><div class="d">5 clientes</div></div>
+    </div>
+    <div class="card demo-overlay" onclick="showUpgrade('Gestión de pauta','Maneja el ad spend de tus clientes con reportes automáticos y fee variable.')">
+      <h3>Campañas en curso (demo)</h3>
+      <div class="lst" style="margin-top:14px">
+        <div class="lst-item"><div class="av a">C</div><div class="ll"><div class="n">Café Verde · Conversión</div><div class="m">$8,500 invertidos · ROAS 3.2x</div></div><span class="pill status-active">Activa</span></div>
+        <div class="lst-item"><div class="av b">L</div><div class="ll"><div class="n">La Cumbre · Reservaciones</div><div class="m">$22,000 invertidos · ROAS 4.8x</div></div><span class="pill status-active">Activa</span></div>
+        <div class="lst-item"><div class="av c">I</div><div class="ll"><div class="n">Inmobiliaria · Leads premium</div><div class="m">$45,000 invertidos · 38 leads cualificados</div></div><span class="pill status-active">Activa</span></div>
+        <div class="lst-item"><div class="av d">H</div><div class="ll"><div class="n">Hotel Anclote · Reconocimiento</div><div class="m">$18,000 invertidos · CPM $24</div></div><span class="pill status-pending">Optimizar</span></div>
+      </div>
+    </div>
+  `;
+};
+
+/* ---------- MARKETING ---------- */
+VIEWS.marketing = function(){
+  return `
+    ${lockedHead('Crecimiento','Email','y WhatsApp marketing','Campañas segmentadas por las 4 áreas. Convierte contactos del CRM en clientes recurrentes.')}
+    <div class="kpis">
+      <div class="kpi accent"><div class="l">Lista total</div><div class="v it">1,284</div><div class="d">Contactos</div></div>
+      <div class="kpi"><div class="l">Tasa apertura</div><div class="v">42%</div><div class="d">Por encima del promedio</div></div>
+      <div class="kpi"><div class="l">Click rate WhatsApp</div><div class="v">68%</div><div class="d">Excelente</div></div>
+      <div class="kpi"><div class="l">Conversión email</div><div class="v">3.4%</div><div class="d">A venta</div></div>
+    </div>
+    <div class="card demo-overlay" onclick="showUpgrade('Email + WhatsApp Marketing','Automatiza campañas segmentadas a tus 4 audiencias. Tu base de leads se convierte en ingreso.',['Segmentación automática por área','Plantillas listas para enviar','Calendario de campañas','Métricas en tiempo real'])">
+      <h3>Campañas recientes (demo)</h3>
+      <table class="tabl" style="margin-top:14px">
+        <thead><tr><th>Campaña</th><th>Segmento</th><th>Enviados</th><th>Apertura</th><th>Conversión</th></tr></thead>
+        <tbody>
+          <tr><td><b>Lanzamiento cohorte mente</b></td><td><span class="pill mente">Mente</span></td><td>342</td><td>48%</td><td>22 inscripciones</td></tr>
+          <tr><td><b>Workshop acuarela</b></td><td><span class="pill arte">Arte</span></td><td>418</td><td>52%</td><td>14 boletos</td></tr>
+          <tr><td><b>Black Friday tienda</b></td><td><span class="pill arte">Arte</span></td><td>1,284</td><td>38%</td><td>8 ventas</td></tr>
+          <tr><td><b>Programa fitness mayo</b></td><td><span class="pill fitness">Fitness</span></td><td>286</td><td>44%</td><td>30 inscripciones</td></tr>
+          <tr><td><b>Audios pack autoestima</b></td><td><span class="pill mente">Mente</span></td><td>684</td><td>40%</td><td>42 packs</td></tr>
+        </tbody>
+      </table>
+    </div>
+  `;
+};
+
+/* ---------- PUBLICACIÓN 1-CLIC ---------- */
+VIEWS['pub-1clic'] = function(){
+  return `
+    ${lockedHead('Crecimiento','Publicación','1-clic a redes','Sube una vez · publica en IG, FB y WhatsApp con un solo click. Ideal para tu obra y tus clientes B2B.')}
+    <div class="kpis">
+      <div class="kpi accent"><div class="l">Publicaciones mes</div><div class="v it">94</div><div class="d">Multi-canal</div></div>
+      <div class="kpi"><div class="l">Tiempo ahorrado</div><div class="v">~26h</div><div class="d">Vs. publicar manual</div></div>
+      <div class="kpi"><div class="l">Engagement promedio</div><div class="v">7.2%</div><div class="d">Cuentas tuyas + B2B</div></div>
+      <div class="kpi"><div class="l">Banco de contenido</div><div class="v">156</div><div class="d">Piezas listas</div></div>
+    </div>
+    <div class="card demo-overlay" onclick="showUpgrade('Publicación 1-clic','Conecta tus cuentas y las de tus clientes. Publica en todas con un solo click.')">
+      <h3>Cola de publicación (demo)</h3>
+      <div class="lst" style="margin-top:14px">
+        <div class="lst-item"><div class="av a">P</div><div class="ll"><div class="n">Reel · proceso óleo "Raíces"</div><div class="m">IG + FB + WA · Hoy 6pm</div></div><span class="pill status-active">Programado</span></div>
+        <div class="lst-item"><div class="av b">F</div><div class="ll"><div class="n">Story · entreno del día</div><div class="m">IG · Hoy 7pm</div></div><span class="pill status-active">Programado</span></div>
+        <div class="lst-item"><div class="av c">M</div><div class="ll"><div class="n">Carrusel · 5 patrones limitantes</div><div class="m">IG + FB · Mañana 10am</div></div><span class="pill status-pending">En revisión</span></div>
+        <div class="lst-item"><div class="av d">B</div><div class="ll"><div class="n">Café Verde · reel barista</div><div class="m">IG · Jue 8 mayo · 9am</div></div><span class="pill status-paid">Aprobado</span></div>
+      </div>
+    </div>
+  `;
+};
+
+/* ---------- FINANZAS ---------- */
+VIEWS.finanzas = function(){
+  return `
+    ${lockedHead('Crecimiento','Reporte','financiero por área','Visualiza qué línea genera más, dónde optimizar, qué cobros están pendientes.')}
+    <div class="kpis">
+      <div class="kpi accent"><div class="l">Ingreso este mes</div><div class="v it">$284K</div><div class="d">+18% vs. anterior</div></div>
+      <div class="kpi"><div class="l">Por cobrar</div><div class="v">$42,800</div><div class="d">12 cobros pendientes</div></div>
+      <div class="kpi"><div class="l">Proyección mes</div><div class="v">$310K</div><div class="d">Confianza alta</div></div>
+      <div class="kpi"><div class="l">Año en curso</div><div class="v">$1.84M</div><div class="d">YTD</div></div>
+    </div>
+    <div class="dash-row">
+      <div class="card demo-overlay" onclick="showUpgrade('Reporte financiero','Saber cuánto te deja cada área es clave para decidir dónde invertir tu tiempo.',['Ingreso por línea de servicio','Proyección de cierre mensual','Cobros pendientes y vencidos','Exportación a Excel y PDF'])">
+        <h3>Ingreso por área (demo)</h3>
+        <div class="bar-chart" style="height:200px;margin-top:14px">
+          <div class="bar" style="height:90%" title="Arte $74K"></div>
+          <div class="bar olive" style="height:75%" title="Fitness $58K"></div>
+          <div class="bar ink" style="height:65%" title="Mente $48K"></div>
+          <div class="bar gold" style="height:80%" title="Redes B2B $58K"></div>
+        </div>
+        <div class="bar-labels"><span>Arte $74K</span><span>Fitness $58K</span><span>Mente $48K</span><span>B2B $58K</span></div>
+      </div>
+      <div class="card">
+        <h3>Cobros pendientes</h3>
+        <div class="lst" style="margin-top:14px">
+          <div class="lst-item"><div class="av a">M</div><div class="ll"><div class="n">Mireya Soto</div><div class="m">Print A2 · 3 días vencido</div></div><span class="pill status-pending">$1,800</span></div>
+          <div class="lst-item"><div class="av b">L</div><div class="ll"><div class="n">La Cumbre</div><div class="m">Mes mayo · vence 15</div></div><span class="pill status-active">$14,000</span></div>
+          <div class="lst-item"><div class="av c">L</div><div class="ll"><div class="n">Lucía Pérez</div><div class="m">Sesión 7 mayo</div></div><span class="pill status-pending">$1,200</span></div>
+          <div class="lst-item"><div class="av d">H</div><div class="ll"><div class="n">Hotel Anclote</div><div class="m">Pauta abril</div></div><span class="pill status-pending">$5,400</span></div>
+        </div>
+      </div>
+    </div>
+  `;
+};
+
+/* ---------- EVENTOS ---------- */
+VIEWS.eventos = function(){
+  return `
+    ${lockedHead('Crecimiento','Eventos','y retiros transformacionales','Tu producto bandera. Cruza arte + fitness + reprogramación en una experiencia única.')}
+    <div class="kpis">
+      <div class="kpi accent"><div class="l">Próximo retiro</div><div class="v it" style="font-size:22px">Sayulita</div><div class="d">14-16 junio</div></div>
+      <div class="kpi"><div class="l">Cupo ocupado</div><div class="v">12/16</div><div class="d">75%</div></div>
+      <div class="kpi"><div class="l">Ingreso retiro</div><div class="v">$108K</div><div class="d">$9,000 × 12</div></div>
+      <div class="kpi"><div class="l">Lista de interés</div><div class="v">38</div><div class="d">Próximo retiro</div></div>
+    </div>
+    <div class="card demo-overlay" onclick="showUpgrade('Eventos / Retiros','Tu producto insignia: experiencias transformacionales completas. Alto ticket, alto impacto.',['Landing del retiro lista','Checkout con pagos parciales','Lista de espera automática','Recordatorios pre-evento'])">
+      <h3>Retiros y eventos programados (demo)</h3>
+      <div class="lst" style="margin-top:14px">
+        <div class="lst-item"><div class="av a">S</div><div class="ll"><div class="n">Retiro Cuerpo·Mente·Arte · Sayulita</div><div class="m">14-16 junio · 3 días · $9,000 / persona</div></div><span class="pill status-active">12/16</span></div>
+        <div class="lst-item"><div class="av b">P</div><div class="ll"><div class="n">Retiro de mujeres · Punta de Mita</div><div class="m">12-14 julio · $11,500 / persona</div></div><span class="pill status-paid">8/14</span></div>
+        <div class="lst-item"><div class="av c">M</div><div class="ll"><div class="n">Mini-retiro urbano · medio día</div><div class="m">Sáb 24 mayo · $1,800 / persona</div></div><span class="pill status-active">22/30</span></div>
+        <div class="lst-item"><div class="av d">A</div><div class="ll"><div class="n">Retiro insignia anual · San Pancho</div><div class="m">7-12 octubre · 5 días · $24,000 / persona</div></div><span class="pill status-new">Pre-venta</span></div>
+      </div>
+    </div>
+  `;
+};
+
+/* ==========================================================
+   INIT
+========================================================== */
+document.addEventListener('keydown',e=>{
+  if(e.key==='Escape'){closeUpgrade();hideLogin();}
+});
+document.getElementById('upgradeModal').addEventListener('click',e=>{
+  if(e.target.id==='upgradeModal') closeUpgrade();
+});
+document.getElementById('loginModal').addEventListener('click',e=>{
+  if(e.target.id==='loginModal') hideLogin();
+});
+
+</script>
+
+</body>
+</html>
